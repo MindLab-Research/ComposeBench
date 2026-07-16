@@ -1,0 +1,21 @@
+# Optional model config for the ComposeBench harness. Copy to a private file and
+# point LLM_YAML at it (e.g. `export LLM_YAML=./llm.yaml`), or skip this file and
+# use environment variables instead (see README / llm_client.py).
+#
+# Do NOT commit real API keys. Keys may be inlined or read from the environment
+# with the ${VAR} syntax shown below.
+
+# Default endpoint used for any model without its own entry:
+baseURL: "https://api.openai.com/v1"
+apiKey: "${OPENAI_API_KEY}"
+
+models:
+  claude-sonnet-4-6:
+    baseURL: "https://api.anthropic.com"
+    apiKey: "${ANTHROPIC_API_KEY}"
+    apiStyle: "anthropic"
+
+  gpt-5.5:
+    baseURL: "https://api.openai.com/v1"
+    apiKey: "${OPENAI_API_KEY}"
+    apiStyle: "openai"

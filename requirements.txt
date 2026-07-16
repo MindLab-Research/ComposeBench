@@ -1,0 +1,7 @@
+# ComposeBench has no third-party dependencies.
+# Generating tasks, running the self-check, and analyzing results use only the
+# Python standard library (Python 3.10+).
+#
+# Running model sweeps (harness.py) also needs the standard library only; it
+# talks to an OpenAI- or Anthropic-compatible HTTP endpoint you configure via
+# environment variables or LLM_YAML (see README).

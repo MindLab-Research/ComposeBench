@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.DS_Store
+# private model config (never commit real keys)
+llm.yaml
+*.local.yaml
+# local run outputs
+results.jsonl
+composebench_results*.jsonl

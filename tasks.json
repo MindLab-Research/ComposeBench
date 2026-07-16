@@ -1,0 +1,8080 @@
+{
+  "tasks": [
+    {
+      "task_id": "chain_d1_00",
+      "kind": "chain",
+      "depth": 1,
+      "width": null,
+      "instruction": "Read sensor 38 and report the exact integer reading.",
+      "answer": 296,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "a",
+          "tool": "read_sensor",
+          "args": [
+            38
+          ]
+        }
+      ],
+      "oracle_return": "$a"
+    },
+    {
+      "task_id": "chain_d1_01",
+      "kind": "chain",
+      "depth": 1,
+      "width": null,
+      "instruction": "Read sensor 27 and report the exact integer reading.",
+      "answer": 334,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "a",
+          "tool": "read_sensor",
+          "args": [
+            27
+          ]
+        }
+      ],
+      "oracle_return": "$a"
+    },
+    {
+      "task_id": "chain_d1_02",
+      "kind": "chain",
+      "depth": 1,
+      "width": null,
+      "instruction": "Read sensor 42 and report the exact integer reading.",
+      "answer": 184,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "a",
+          "tool": "read_sensor",
+          "args": [
+            42
+          ]
+        }
+      ],
+      "oracle_return": "$a"
+    },
+    {
+      "task_id": "chain_d1_03",
+      "kind": "chain",
+      "depth": 1,
+      "width": null,
+      "instruction": "Read sensor 20 and report the exact integer reading.",
+      "answer": 257,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "a",
+          "tool": "read_sensor",
+          "args": [
+            20
+          ]
+        }
+      ],
+      "oracle_return": "$a"
+    },
+    {
+      "task_id": "chain_d1_04",
+      "kind": "chain",
+      "depth": 1,
+      "width": null,
+      "instruction": "Read sensor 11 and report the exact integer reading.",
+      "answer": 269,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "a",
+          "tool": "read_sensor",
+          "args": [
+            11
+          ]
+        }
+      ],
+      "oracle_return": "$a"
+    },
+    {
+      "task_id": "chain_d1_05",
+      "kind": "chain",
+      "depth": 1,
+      "width": null,
+      "instruction": "Read sensor 26 and report the exact integer reading.",
+      "answer": 301,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "a",
+          "tool": "read_sensor",
+          "args": [
+            26
+          ]
+        }
+      ],
+      "oracle_return": "$a"
+    },
+    {
+      "task_id": "chain_d1_06",
+      "kind": "chain",
+      "depth": 1,
+      "width": null,
+      "instruction": "Read sensor 27 and report the exact integer reading.",
+      "answer": 334,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "a",
+          "tool": "read_sensor",
+          "args": [
+            27
+          ]
+        }
+      ],
+      "oracle_return": "$a"
+    },
+    {
+      "task_id": "chain_d1_07",
+      "kind": "chain",
+      "depth": 1,
+      "width": null,
+      "instruction": "Read sensor 28 and report the exact integer reading.",
+      "answer": 285,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "a",
+          "tool": "read_sensor",
+          "args": [
+            28
+          ]
+        }
+      ],
+      "oracle_return": "$a"
+    },
+    {
+      "task_id": "chain_d1_08",
+      "kind": "chain",
+      "depth": 1,
+      "width": null,
+      "instruction": "Read sensor 37 and report the exact integer reading.",
+      "answer": 247,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "a",
+          "tool": "read_sensor",
+          "args": [
+            37
+          ]
+        }
+      ],
+      "oracle_return": "$a"
+    },
+    {
+      "task_id": "chain_d1_09",
+      "kind": "chain",
+      "depth": 1,
+      "width": null,
+      "instruction": "Read sensor 39 and report the exact integer reading.",
+      "answer": 178,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "a",
+          "tool": "read_sensor",
+          "args": [
+            39
+          ]
+        }
+      ],
+      "oracle_return": "$a"
+    },
+    {
+      "task_id": "chain_d1_10",
+      "kind": "chain",
+      "depth": 1,
+      "width": null,
+      "instruction": "Read sensor 6 and report the exact integer reading.",
+      "answer": 198,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "a",
+          "tool": "read_sensor",
+          "args": [
+            6
+          ]
+        }
+      ],
+      "oracle_return": "$a"
+    },
+    {
+      "task_id": "chain_d1_11",
+      "kind": "chain",
+      "depth": 1,
+      "width": null,
+      "instruction": "Read sensor 42 and report the exact integer reading.",
+      "answer": 184,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "a",
+          "tool": "read_sensor",
+          "args": [
+            42
+          ]
+        }
+      ],
+      "oracle_return": "$a"
+    },
+    {
+      "task_id": "chain_d2_00",
+      "kind": "chain",
+      "depth": 2,
+      "width": null,
+      "instruction": "Read sensor 50, then calibrate that reading with offset 10. Report the exact integer calibrated value.",
+      "answer": 281,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "a",
+          "tool": "read_sensor",
+          "args": [
+            50
+          ]
+        },
+        {
+          "id": "b",
+          "tool": "calibrate",
+          "args": [
+            "$a",
+            10
+          ]
+        }
+      ],
+      "oracle_return": "$b"
+    },
+    {
+      "task_id": "chain_d2_01",
+      "kind": "chain",
+      "depth": 2,
+      "width": null,
+      "instruction": "Read sensor 29, then calibrate that reading with offset 2. Report the exact integer calibrated value.",
+      "answer": 321,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "a",
+          "tool": "read_sensor",
+          "args": [
+            29
+          ]
+        },
+        {
+          "id": "b",
+          "tool": "calibrate",
+          "args": [
+            "$a",
+            2
+          ]
+        }
+      ],
+      "oracle_return": "$b"
+    },
+    {
+      "task_id": "chain_d2_02",
+      "kind": "chain",
+      "depth": 2,
+      "width": null,
+      "instruction": "Read sensor 45, then calibrate that reading with offset 6. Report the exact integer calibrated value.",
+      "answer": 324,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "a",
+          "tool": "read_sensor",
+          "args": [
+            45
+          ]
+        },
+        {
+          "id": "b",
+          "tool": "calibrate",
+          "args": [
+            "$a",
+            6
+          ]
+        }
+      ],
+      "oracle_return": "$b"
+    },
+    {
+      "task_id": "chain_d2_03",
+      "kind": "chain",
+      "depth": 2,
+      "width": null,
+      "instruction": "Read sensor 49, then calibrate that reading with offset 11. Report the exact integer calibrated value.",
+      "answer": 337,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "a",
+          "tool": "read_sensor",
+          "args": [
+            49
+          ]
+        },
+        {
+          "id": "b",
+          "tool": "calibrate",
+          "args": [
+            "$a",
+            11
+          ]
+        }
+      ],
+      "oracle_return": "$b"
+    },
+    {
+      "task_id": "chain_d2_04",
+      "kind": "chain",
+      "depth": 2,
+      "width": null,
+      "instruction": "Read sensor 43, then calibrate that reading with offset -6. Report the exact integer calibrated value.",
+      "answer": 196,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "a",
+          "tool": "read_sensor",
+          "args": [
+            43
+          ]
+        },
+        {
+          "id": "b",
+          "tool": "calibrate",
+          "args": [
+            "$a",
+            -6
+          ]
+        }
+      ],
+      "oracle_return": "$b"
+    },
+    {
+      "task_id": "chain_d2_05",
+      "kind": "chain",
+      "depth": 2,
+      "width": null,
+      "instruction": "Read sensor 4, then calibrate that reading with offset -3. Report the exact integer calibrated value.",
+      "answer": 105,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "a",
+          "tool": "read_sensor",
+          "args": [
+            4
+          ]
+        },
+        {
+          "id": "b",
+          "tool": "calibrate",
+          "args": [
+            "$a",
+            -3
+          ]
+        }
+      ],
+      "oracle_return": "$b"
+    },
+    {
+      "task_id": "chain_d2_06",
+      "kind": "chain",
+      "depth": 2,
+      "width": null,
+      "instruction": "Read sensor 48, then calibrate that reading with offset -6. Report the exact integer calibrated value.",
+      "answer": 173,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "a",
+          "tool": "read_sensor",
+          "args": [
+            48
+          ]
+        },
+        {
+          "id": "b",
+          "tool": "calibrate",
+          "args": [
+            "$a",
+            -6
+          ]
+        }
+      ],
+      "oracle_return": "$b"
+    },
+    {
+      "task_id": "chain_d2_07",
+      "kind": "chain",
+      "depth": 2,
+      "width": null,
+      "instruction": "Read sensor 27, then calibrate that reading with offset 10. Report the exact integer calibrated value.",
+      "answer": 344,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "a",
+          "tool": "read_sensor",
+          "args": [
+            27
+          ]
+        },
+        {
+          "id": "b",
+          "tool": "calibrate",
+          "args": [
+            "$a",
+            10
+          ]
+        }
+      ],
+      "oracle_return": "$b"
+    },
+    {
+      "task_id": "chain_d2_08",
+      "kind": "chain",
+      "depth": 2,
+      "width": null,
+      "instruction": "Read sensor 7, then calibrate that reading with offset 4. Report the exact integer calibrated value.",
+      "answer": 188,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "a",
+          "tool": "read_sensor",
+          "args": [
+            7
+          ]
+        },
+        {
+          "id": "b",
+          "tool": "calibrate",
+          "args": [
+            "$a",
+            4
+          ]
+        }
+      ],
+      "oracle_return": "$b"
+    },
+    {
+      "task_id": "chain_d2_09",
+      "kind": "chain",
+      "depth": 2,
+      "width": null,
+      "instruction": "Read sensor 34, then calibrate that reading with offset -3. Report the exact integer calibrated value.",
+      "answer": 301,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "a",
+          "tool": "read_sensor",
+          "args": [
+            34
+          ]
+        },
+        {
+          "id": "b",
+          "tool": "calibrate",
+          "args": [
+            "$a",
+            -3
+          ]
+        }
+      ],
+      "oracle_return": "$b"
+    },
+    {
+      "task_id": "chain_d2_10",
+      "kind": "chain",
+      "depth": 2,
+      "width": null,
+      "instruction": "Read sensor 38, then calibrate that reading with offset 5. Report the exact integer calibrated value.",
+      "answer": 301,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "a",
+          "tool": "read_sensor",
+          "args": [
+            38
+          ]
+        },
+        {
+          "id": "b",
+          "tool": "calibrate",
+          "args": [
+            "$a",
+            5
+          ]
+        }
+      ],
+      "oracle_return": "$b"
+    },
+    {
+      "task_id": "chain_d2_11",
+      "kind": "chain",
+      "depth": 2,
+      "width": null,
+      "instruction": "Read sensor 63, then calibrate that reading with offset -9. Report the exact integer calibrated value.",
+      "answer": 188,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "a",
+          "tool": "read_sensor",
+          "args": [
+            63
+          ]
+        },
+        {
+          "id": "b",
+          "tool": "calibrate",
+          "args": [
+            "$a",
+            -9
+          ]
+        }
+      ],
+      "oracle_return": "$b"
+    },
+    {
+      "task_id": "chain_d3_00",
+      "kind": "chain",
+      "depth": 3,
+      "width": null,
+      "instruction": "Read sensor 57, calibrate that reading with offset -3, then scale the calibrated value by factor 3. Report the exact integer scaled value.",
+      "answer": 663,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "a",
+          "tool": "read_sensor",
+          "args": [
+            57
+          ]
+        },
+        {
+          "id": "b",
+          "tool": "calibrate",
+          "args": [
+            "$a",
+            -3
+          ]
+        },
+        {
+          "id": "c",
+          "tool": "scale",
+          "args": [
+            "$b",
+            3
+          ]
+        }
+      ],
+      "oracle_return": "$c"
+    },
+    {
+      "task_id": "chain_d3_01",
+      "kind": "chain",
+      "depth": 3,
+      "width": null,
+      "instruction": "Read sensor 37, calibrate that reading with offset 5, then scale the calibrated value by factor 4. Report the exact integer scaled value.",
+      "answer": 1008,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "a",
+          "tool": "read_sensor",
+          "args": [
+            37
+          ]
+        },
+        {
+          "id": "b",
+          "tool": "calibrate",
+          "args": [
+            "$a",
+            5
+          ]
+        },
+        {
+          "id": "c",
+          "tool": "scale",
+          "args": [
+            "$b",
+            4
+          ]
+        }
+      ],
+      "oracle_return": "$c"
+    },
+    {
+      "task_id": "chain_d3_02",
+      "kind": "chain",
+      "depth": 3,
+      "width": null,
+      "instruction": "Read sensor 59, calibrate that reading with offset -3, then scale the calibrated value by factor 4. Report the exact integer scaled value.",
+      "answer": 1004,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "a",
+          "tool": "read_sensor",
+          "args": [
+            59
+          ]
+        },
+        {
+          "id": "b",
+          "tool": "calibrate",
+          "args": [
+            "$a",
+            -3
+          ]
+        },
+        {
+          "id": "c",
+          "tool": "scale",
+          "args": [
+            "$b",
+            4
+          ]
+        }
+      ],
+      "oracle_return": "$c"
+    },
+    {
+      "task_id": "chain_d3_03",
+      "kind": "chain",
+      "depth": 3,
+      "width": null,
+      "instruction": "Read sensor 14, calibrate that reading with offset 5, then scale the calibrated value by factor 5. Report the exact integer scaled value.",
+      "answer": 505,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "a",
+          "tool": "read_sensor",
+          "args": [
+            14
+          ]
+        },
+        {
+          "id": "b",
+          "tool": "calibrate",
+          "args": [
+            "$a",
+            5
+          ]
+        },
+        {
+          "id": "c",
+          "tool": "scale",
+          "args": [
+            "$b",
+            5
+          ]
+        }
+      ],
+      "oracle_return": "$c"
+    },
+    {
+      "task_id": "chain_d3_04",
+      "kind": "chain",
+      "depth": 3,
+      "width": null,
+      "instruction": "Read sensor 6, calibrate that reading with offset -5, then scale the calibrated value by factor 3. Report the exact integer scaled value.",
+      "answer": 579,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "a",
+          "tool": "read_sensor",
+          "args": [
+            6
+          ]
+        },
+        {
+          "id": "b",
+          "tool": "calibrate",
+          "args": [
+            "$a",
+            -5
+          ]
+        },
+        {
+          "id": "c",
+          "tool": "scale",
+          "args": [
+            "$b",
+            3
+          ]
+        }
+      ],
+      "oracle_return": "$c"
+    },
+    {
+      "task_id": "chain_d3_05",
+      "kind": "chain",
+      "depth": 3,
+      "width": null,
+      "instruction": "Read sensor 43, calibrate that reading with offset -11, then scale the calibrated value by factor 6. Report the exact integer scaled value.",
+      "answer": 1146,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "a",
+          "tool": "read_sensor",
+          "args": [
+            43
+          ]
+        },
+        {
+          "id": "b",
+          "tool": "calibrate",
+          "args": [
+            "$a",
+            -11
+          ]
+        },
+        {
+          "id": "c",
+          "tool": "scale",
+          "args": [
+            "$b",
+            6
+          ]
+        }
+      ],
+      "oracle_return": "$c"
+    },
+    {
+      "task_id": "chain_d3_06",
+      "kind": "chain",
+      "depth": 3,
+      "width": null,
+      "instruction": "Read sensor 40, calibrate that reading with offset 1, then scale the calibrated value by factor 3. Report the exact integer scaled value.",
+      "answer": 972,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "a",
+          "tool": "read_sensor",
+          "args": [
+            40
+          ]
+        },
+        {
+          "id": "b",
+          "tool": "calibrate",
+          "args": [
+            "$a",
+            1
+          ]
+        },
+        {
+          "id": "c",
+          "tool": "scale",
+          "args": [
+            "$b",
+            3
+          ]
+        }
+      ],
+      "oracle_return": "$c"
+    },
+    {
+      "task_id": "chain_d3_07",
+      "kind": "chain",
+      "depth": 3,
+      "width": null,
+      "instruction": "Read sensor 39, calibrate that reading with offset 10, then scale the calibrated value by factor 6. Report the exact integer scaled value.",
+      "answer": 1128,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "a",
+          "tool": "read_sensor",
+          "args": [
+            39
+          ]
+        },
+        {
+          "id": "b",
+          "tool": "calibrate",
+          "args": [
+            "$a",
+            10
+          ]
+        },
+        {
+          "id": "c",
+          "tool": "scale",
+          "args": [
+            "$b",
+            6
+          ]
+        }
+      ],
+      "oracle_return": "$c"
+    },
+    {
+      "task_id": "chain_d3_08",
+      "kind": "chain",
+      "depth": 3,
+      "width": null,
+      "instruction": "Read sensor 7, calibrate that reading with offset -7, then scale the calibrated value by factor 3. Report the exact integer scaled value.",
+      "answer": 531,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "a",
+          "tool": "read_sensor",
+          "args": [
+            7
+          ]
+        },
+        {
+          "id": "b",
+          "tool": "calibrate",
+          "args": [
+            "$a",
+            -7
+          ]
+        },
+        {
+          "id": "c",
+          "tool": "scale",
+          "args": [
+            "$b",
+            3
+          ]
+        }
+      ],
+      "oracle_return": "$c"
+    },
+    {
+      "task_id": "chain_d3_09",
+      "kind": "chain",
+      "depth": 3,
+      "width": null,
+      "instruction": "Read sensor 36, calibrate that reading with offset -10, then scale the calibrated value by factor 5. Report the exact integer scaled value.",
+      "answer": 555,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "a",
+          "tool": "read_sensor",
+          "args": [
+            36
+          ]
+        },
+        {
+          "id": "b",
+          "tool": "calibrate",
+          "args": [
+            "$a",
+            -10
+          ]
+        },
+        {
+          "id": "c",
+          "tool": "scale",
+          "args": [
+            "$b",
+            5
+          ]
+        }
+      ],
+      "oracle_return": "$c"
+    },
+    {
+      "task_id": "chain_d3_10",
+      "kind": "chain",
+      "depth": 3,
+      "width": null,
+      "instruction": "Read sensor 4, calibrate that reading with offset -9, then scale the calibrated value by factor 2. Report the exact integer scaled value.",
+      "answer": 198,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "a",
+          "tool": "read_sensor",
+          "args": [
+            4
+          ]
+        },
+        {
+          "id": "b",
+          "tool": "calibrate",
+          "args": [
+            "$a",
+            -9
+          ]
+        },
+        {
+          "id": "c",
+          "tool": "scale",
+          "args": [
+            "$b",
+            2
+          ]
+        }
+      ],
+      "oracle_return": "$c"
+    },
+    {
+      "task_id": "chain_d3_11",
+      "kind": "chain",
+      "depth": 3,
+      "width": null,
+      "instruction": "Read sensor 24, calibrate that reading with offset 0, then scale the calibrated value by factor 6. Report the exact integer scaled value.",
+      "answer": 750,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "a",
+          "tool": "read_sensor",
+          "args": [
+            24
+          ]
+        },
+        {
+          "id": "b",
+          "tool": "calibrate",
+          "args": [
+            "$a",
+            0
+          ]
+        },
+        {
+          "id": "c",
+          "tool": "scale",
+          "args": [
+            "$b",
+            6
+          ]
+        }
+      ],
+      "oracle_return": "$c"
+    },
+    {
+      "task_id": "chain_d4_00",
+      "kind": "chain",
+      "depth": 4,
+      "width": null,
+      "instruction": "Read sensor 24, calibrate that reading with offset -12, scale the calibrated value by factor 2, then subtract baseline 127. Report the exact integer final value.",
+      "answer": 99,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "a",
+          "tool": "read_sensor",
+          "args": [
+            24
+          ]
+        },
+        {
+          "id": "b",
+          "tool": "calibrate",
+          "args": [
+            "$a",
+            -12
+          ]
+        },
+        {
+          "id": "c",
+          "tool": "scale",
+          "args": [
+            "$b",
+            2
+          ]
+        },
+        {
+          "id": "d",
+          "tool": "difference",
+          "args": [
+            "$c",
+            127
+          ]
+        }
+      ],
+      "oracle_return": "$d"
+    },
+    {
+      "task_id": "chain_d4_01",
+      "kind": "chain",
+      "depth": 4,
+      "width": null,
+      "instruction": "Read sensor 52, calibrate that reading with offset -11, scale the calibrated value by factor 6, then subtract baseline 265. Report the exact integer final value.",
+      "answer": 437,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "a",
+          "tool": "read_sensor",
+          "args": [
+            52
+          ]
+        },
+        {
+          "id": "b",
+          "tool": "calibrate",
+          "args": [
+            "$a",
+            -11
+          ]
+        },
+        {
+          "id": "c",
+          "tool": "scale",
+          "args": [
+            "$b",
+            6
+          ]
+        },
+        {
+          "id": "d",
+          "tool": "difference",
+          "args": [
+            "$c",
+            265
+          ]
+        }
+      ],
+      "oracle_return": "$d"
+    },
+    {
+      "task_id": "chain_d4_02",
+      "kind": "chain",
+      "depth": 4,
+      "width": null,
+      "instruction": "Read sensor 16, calibrate that reading with offset -4, scale the calibrated value by factor 4, then subtract baseline 155. Report the exact integer final value.",
+      "answer": 789,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "a",
+          "tool": "read_sensor",
+          "args": [
+            16
+          ]
+        },
+        {
+          "id": "b",
+          "tool": "calibrate",
+          "args": [
+            "$a",
+            -4
+          ]
+        },
+        {
+          "id": "c",
+          "tool": "scale",
+          "args": [
+            "$b",
+            4
+          ]
+        },
+        {
+          "id": "d",
+          "tool": "difference",
+          "args": [
+            "$c",
+            155
+          ]
+        }
+      ],
+      "oracle_return": "$d"
+    },
+    {
+      "task_id": "chain_d4_03",
+      "kind": "chain",
+      "depth": 4,
+      "width": null,
+      "instruction": "Read sensor 12, calibrate that reading with offset -9, scale the calibrated value by factor 5, then subtract baseline 164. Report the exact integer final value.",
+      "answer": 96,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "a",
+          "tool": "read_sensor",
+          "args": [
+            12
+          ]
+        },
+        {
+          "id": "b",
+          "tool": "calibrate",
+          "args": [
+            "$a",
+            -9
+          ]
+        },
+        {
+          "id": "c",
+          "tool": "scale",
+          "args": [
+            "$b",
+            5
+          ]
+        },
+        {
+          "id": "d",
+          "tool": "difference",
+          "args": [
+            "$c",
+            164
+          ]
+        }
+      ],
+      "oracle_return": "$d"
+    },
+    {
+      "task_id": "chain_d4_04",
+      "kind": "chain",
+      "depth": 4,
+      "width": null,
+      "instruction": "Read sensor 44, calibrate that reading with offset -7, scale the calibrated value by factor 3, then subtract baseline 144. Report the exact integer final value.",
+      "answer": 777,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "a",
+          "tool": "read_sensor",
+          "args": [
+            44
+          ]
+        },
+        {
+          "id": "b",
+          "tool": "calibrate",
+          "args": [
+            "$a",
+            -7
+          ]
+        },
+        {
+          "id": "c",
+          "tool": "scale",
+          "args": [
+            "$b",
+            3
+          ]
+        },
+        {
+          "id": "d",
+          "tool": "difference",
+          "args": [
+            "$c",
+            144
+          ]
+        }
+      ],
+      "oracle_return": "$d"
+    },
+    {
+      "task_id": "chain_d4_05",
+      "kind": "chain",
+      "depth": 4,
+      "width": null,
+      "instruction": "Read sensor 57, calibrate that reading with offset -9, scale the calibrated value by factor 4, then subtract baseline 237. Report the exact integer final value.",
+      "answer": 623,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "a",
+          "tool": "read_sensor",
+          "args": [
+            57
+          ]
+        },
+        {
+          "id": "b",
+          "tool": "calibrate",
+          "args": [
+            "$a",
+            -9
+          ]
+        },
+        {
+          "id": "c",
+          "tool": "scale",
+          "args": [
+            "$b",
+            4
+          ]
+        },
+        {
+          "id": "d",
+          "tool": "difference",
+          "args": [
+            "$c",
+            237
+          ]
+        }
+      ],
+      "oracle_return": "$d"
+    },
+    {
+      "task_id": "chain_d4_06",
+      "kind": "chain",
+      "depth": 4,
+      "width": null,
+      "instruction": "Read sensor 20, calibrate that reading with offset 9, scale the calibrated value by factor 5, then subtract baseline 260. Report the exact integer final value.",
+      "answer": 1070,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "a",
+          "tool": "read_sensor",
+          "args": [
+            20
+          ]
+        },
+        {
+          "id": "b",
+          "tool": "calibrate",
+          "args": [
+            "$a",
+            9
+          ]
+        },
+        {
+          "id": "c",
+          "tool": "scale",
+          "args": [
+            "$b",
+            5
+          ]
+        },
+        {
+          "id": "d",
+          "tool": "difference",
+          "args": [
+            "$c",
+            260
+          ]
+        }
+      ],
+      "oracle_return": "$d"
+    },
+    {
+      "task_id": "chain_d4_07",
+      "kind": "chain",
+      "depth": 4,
+      "width": null,
+      "instruction": "Read sensor 13, calibrate that reading with offset 3, scale the calibrated value by factor 5, then subtract baseline 145. Report the exact integer final value.",
+      "answer": 1380,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "a",
+          "tool": "read_sensor",
+          "args": [
+            13
+          ]
+        },
+        {
+          "id": "b",
+          "tool": "calibrate",
+          "args": [
+            "$a",
+            3
+          ]
+        },
+        {
+          "id": "c",
+          "tool": "scale",
+          "args": [
+            "$b",
+            5
+          ]
+        },
+        {
+          "id": "d",
+          "tool": "difference",
+          "args": [
+            "$c",
+            145
+          ]
+        }
+      ],
+      "oracle_return": "$d"
+    },
+    {
+      "task_id": "chain_d4_08",
+      "kind": "chain",
+      "depth": 4,
+      "width": null,
+      "instruction": "Read sensor 52, calibrate that reading with offset 11, scale the calibrated value by factor 4, then subtract baseline 275. Report the exact integer final value.",
+      "answer": 281,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "a",
+          "tool": "read_sensor",
+          "args": [
+            52
+          ]
+        },
+        {
+          "id": "b",
+          "tool": "calibrate",
+          "args": [
+            "$a",
+            11
+          ]
+        },
+        {
+          "id": "c",
+          "tool": "scale",
+          "args": [
+            "$b",
+            4
+          ]
+        },
+        {
+          "id": "d",
+          "tool": "difference",
+          "args": [
+            "$c",
+            275
+          ]
+        }
+      ],
+      "oracle_return": "$d"
+    },
+    {
+      "task_id": "chain_d4_09",
+      "kind": "chain",
+      "depth": 4,
+      "width": null,
+      "instruction": "Read sensor 18, calibrate that reading with offset -7, scale the calibrated value by factor 4, then subtract baseline 151. Report the exact integer final value.",
+      "answer": 585,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "a",
+          "tool": "read_sensor",
+          "args": [
+            18
+          ]
+        },
+        {
+          "id": "b",
+          "tool": "calibrate",
+          "args": [
+            "$a",
+            -7
+          ]
+        },
+        {
+          "id": "c",
+          "tool": "scale",
+          "args": [
+            "$b",
+            4
+          ]
+        },
+        {
+          "id": "d",
+          "tool": "difference",
+          "args": [
+            "$c",
+            151
+          ]
+        }
+      ],
+      "oracle_return": "$d"
+    },
+    {
+      "task_id": "chain_d4_10",
+      "kind": "chain",
+      "depth": 4,
+      "width": null,
+      "instruction": "Read sensor 55, calibrate that reading with offset 5, scale the calibrated value by factor 5, then subtract baseline 277. Report the exact integer final value.",
+      "answer": 1478,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "a",
+          "tool": "read_sensor",
+          "args": [
+            55
+          ]
+        },
+        {
+          "id": "b",
+          "tool": "calibrate",
+          "args": [
+            "$a",
+            5
+          ]
+        },
+        {
+          "id": "c",
+          "tool": "scale",
+          "args": [
+            "$b",
+            5
+          ]
+        },
+        {
+          "id": "d",
+          "tool": "difference",
+          "args": [
+            "$c",
+            277
+          ]
+        }
+      ],
+      "oracle_return": "$d"
+    },
+    {
+      "task_id": "chain_d4_11",
+      "kind": "chain",
+      "depth": 4,
+      "width": null,
+      "instruction": "Read sensor 46, calibrate that reading with offset 7, scale the calibrated value by factor 6, then subtract baseline 299. Report the exact integer final value.",
+      "answer": 655,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "a",
+          "tool": "read_sensor",
+          "args": [
+            46
+          ]
+        },
+        {
+          "id": "b",
+          "tool": "calibrate",
+          "args": [
+            "$a",
+            7
+          ]
+        },
+        {
+          "id": "c",
+          "tool": "scale",
+          "args": [
+            "$b",
+            6
+          ]
+        },
+        {
+          "id": "d",
+          "tool": "difference",
+          "args": [
+            "$c",
+            299
+          ]
+        }
+      ],
+      "oracle_return": "$d"
+    },
+    {
+      "task_id": "chain_d5_00",
+      "kind": "chain",
+      "depth": 5,
+      "width": null,
+      "instruction": "Read sensor 18, calibrate that reading with offset 1, scale the calibrated value by factor 4, subtract baseline 173, then aggregate the result with anchor 27. Report the exact integer final value.",
+      "answer": 622,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "a",
+          "tool": "read_sensor",
+          "args": [
+            18
+          ]
+        },
+        {
+          "id": "b",
+          "tool": "calibrate",
+          "args": [
+            "$a",
+            1
+          ]
+        },
+        {
+          "id": "c",
+          "tool": "scale",
+          "args": [
+            "$b",
+            4
+          ]
+        },
+        {
+          "id": "d",
+          "tool": "difference",
+          "args": [
+            "$c",
+            173
+          ]
+        },
+        {
+          "id": "e",
+          "tool": "aggregate",
+          "args": [
+            [
+              "$d",
+              27
+            ]
+          ]
+        }
+      ],
+      "oracle_return": "$e"
+    },
+    {
+      "task_id": "chain_d5_01",
+      "kind": "chain",
+      "depth": 5,
+      "width": null,
+      "instruction": "Read sensor 40, calibrate that reading with offset 7, scale the calibrated value by factor 2, subtract baseline 164, then aggregate the result with anchor 16. Report the exact integer final value.",
+      "answer": 512,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "a",
+          "tool": "read_sensor",
+          "args": [
+            40
+          ]
+        },
+        {
+          "id": "b",
+          "tool": "calibrate",
+          "args": [
+            "$a",
+            7
+          ]
+        },
+        {
+          "id": "c",
+          "tool": "scale",
+          "args": [
+            "$b",
+            2
+          ]
+        },
+        {
+          "id": "d",
+          "tool": "difference",
+          "args": [
+            "$c",
+            164
+          ]
+        },
+        {
+          "id": "e",
+          "tool": "aggregate",
+          "args": [
+            [
+              "$d",
+              16
+            ]
+          ]
+        }
+      ],
+      "oracle_return": "$e"
+    },
+    {
+      "task_id": "chain_d5_02",
+      "kind": "chain",
+      "depth": 5,
+      "width": null,
+      "instruction": "Read sensor 63, calibrate that reading with offset 12, scale the calibrated value by factor 2, subtract baseline 142, then aggregate the result with anchor 18. Report the exact integer final value.",
+      "answer": 294,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "a",
+          "tool": "read_sensor",
+          "args": [
+            63
+          ]
+        },
+        {
+          "id": "b",
+          "tool": "calibrate",
+          "args": [
+            "$a",
+            12
+          ]
+        },
+        {
+          "id": "c",
+          "tool": "scale",
+          "args": [
+            "$b",
+            2
+          ]
+        },
+        {
+          "id": "d",
+          "tool": "difference",
+          "args": [
+            "$c",
+            142
+          ]
+        },
+        {
+          "id": "e",
+          "tool": "aggregate",
+          "args": [
+            [
+              "$d",
+              18
+            ]
+          ]
+        }
+      ],
+      "oracle_return": "$e"
+    },
+    {
+      "task_id": "chain_d5_03",
+      "kind": "chain",
+      "depth": 5,
+      "width": null,
+      "instruction": "Read sensor 61, calibrate that reading with offset 10, scale the calibrated value by factor 3, subtract baseline 134, then aggregate the result with anchor 52. Report the exact integer final value.",
+      "answer": 821,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "a",
+          "tool": "read_sensor",
+          "args": [
+            61
+          ]
+        },
+        {
+          "id": "b",
+          "tool": "calibrate",
+          "args": [
+            "$a",
+            10
+          ]
+        },
+        {
+          "id": "c",
+          "tool": "scale",
+          "args": [
+            "$b",
+            3
+          ]
+        },
+        {
+          "id": "d",
+          "tool": "difference",
+          "args": [
+            "$c",
+            134
+          ]
+        },
+        {
+          "id": "e",
+          "tool": "aggregate",
+          "args": [
+            [
+              "$d",
+              52
+            ]
+          ]
+        }
+      ],
+      "oracle_return": "$e"
+    },
+    {
+      "task_id": "chain_d5_04",
+      "kind": "chain",
+      "depth": 5,
+      "width": null,
+      "instruction": "Read sensor 24, calibrate that reading with offset -11, scale the calibrated value by factor 6, subtract baseline 227, then aggregate the result with anchor 64. Report the exact integer final value.",
+      "answer": 521,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "a",
+          "tool": "read_sensor",
+          "args": [
+            24
+          ]
+        },
+        {
+          "id": "b",
+          "tool": "calibrate",
+          "args": [
+            "$a",
+            -11
+          ]
+        },
+        {
+          "id": "c",
+          "tool": "scale",
+          "args": [
+            "$b",
+            6
+          ]
+        },
+        {
+          "id": "d",
+          "tool": "difference",
+          "args": [
+            "$c",
+            227
+          ]
+        },
+        {
+          "id": "e",
+          "tool": "aggregate",
+          "args": [
+            [
+              "$d",
+              64
+            ]
+          ]
+        }
+      ],
+      "oracle_return": "$e"
+    },
+    {
+      "task_id": "chain_d5_05",
+      "kind": "chain",
+      "depth": 5,
+      "width": null,
+      "instruction": "Read sensor 57, calibrate that reading with offset 9, scale the calibrated value by factor 4, subtract baseline 219, then aggregate the result with anchor 27. Report the exact integer final value.",
+      "answer": 740,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "a",
+          "tool": "read_sensor",
+          "args": [
+            57
+          ]
+        },
+        {
+          "id": "b",
+          "tool": "calibrate",
+          "args": [
+            "$a",
+            9
+          ]
+        },
+        {
+          "id": "c",
+          "tool": "scale",
+          "args": [
+            "$b",
+            4
+          ]
+        },
+        {
+          "id": "d",
+          "tool": "difference",
+          "args": [
+            "$c",
+            219
+          ]
+        },
+        {
+          "id": "e",
+          "tool": "aggregate",
+          "args": [
+            [
+              "$d",
+              27
+            ]
+          ]
+        }
+      ],
+      "oracle_return": "$e"
+    },
+    {
+      "task_id": "chain_d5_06",
+      "kind": "chain",
+      "depth": 5,
+      "width": null,
+      "instruction": "Read sensor 56, calibrate that reading with offset -2, scale the calibrated value by factor 4, subtract baseline 224, then aggregate the result with anchor 49. Report the exact integer final value.",
+      "answer": 617,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "a",
+          "tool": "read_sensor",
+          "args": [
+            56
+          ]
+        },
+        {
+          "id": "b",
+          "tool": "calibrate",
+          "args": [
+            "$a",
+            -2
+          ]
+        },
+        {
+          "id": "c",
+          "tool": "scale",
+          "args": [
+            "$b",
+            4
+          ]
+        },
+        {
+          "id": "d",
+          "tool": "difference",
+          "args": [
+            "$c",
+            224
+          ]
+        },
+        {
+          "id": "e",
+          "tool": "aggregate",
+          "args": [
+            [
+              "$d",
+              49
+            ]
+          ]
+        }
+      ],
+      "oracle_return": "$e"
+    },
+    {
+      "task_id": "chain_d5_07",
+      "kind": "chain",
+      "depth": 5,
+      "width": null,
+      "instruction": "Read sensor 25, calibrate that reading with offset -9, scale the calibrated value by factor 4, subtract baseline 267, then aggregate the result with anchor 81. Report the exact integer final value.",
+      "answer": 638,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "a",
+          "tool": "read_sensor",
+          "args": [
+            25
+          ]
+        },
+        {
+          "id": "b",
+          "tool": "calibrate",
+          "args": [
+            "$a",
+            -9
+          ]
+        },
+        {
+          "id": "c",
+          "tool": "scale",
+          "args": [
+            "$b",
+            4
+          ]
+        },
+        {
+          "id": "d",
+          "tool": "difference",
+          "args": [
+            "$c",
+            267
+          ]
+        },
+        {
+          "id": "e",
+          "tool": "aggregate",
+          "args": [
+            [
+              "$d",
+              81
+            ]
+          ]
+        }
+      ],
+      "oracle_return": "$e"
+    },
+    {
+      "task_id": "chain_d5_08",
+      "kind": "chain",
+      "depth": 5,
+      "width": null,
+      "instruction": "Read sensor 4, calibrate that reading with offset -8, scale the calibrated value by factor 5, subtract baseline 266, then aggregate the result with anchor 66. Report the exact integer final value.",
+      "answer": 300,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "a",
+          "tool": "read_sensor",
+          "args": [
+            4
+          ]
+        },
+        {
+          "id": "b",
+          "tool": "calibrate",
+          "args": [
+            "$a",
+            -8
+          ]
+        },
+        {
+          "id": "c",
+          "tool": "scale",
+          "args": [
+            "$b",
+            5
+          ]
+        },
+        {
+          "id": "d",
+          "tool": "difference",
+          "args": [
+            "$c",
+            266
+          ]
+        },
+        {
+          "id": "e",
+          "tool": "aggregate",
+          "args": [
+            [
+              "$d",
+              66
+            ]
+          ]
+        }
+      ],
+      "oracle_return": "$e"
+    },
+    {
+      "task_id": "chain_d5_09",
+      "kind": "chain",
+      "depth": 5,
+      "width": null,
+      "instruction": "Read sensor 27, calibrate that reading with offset 7, scale the calibrated value by factor 3, subtract baseline 128, then aggregate the result with anchor 94. Report the exact integer final value.",
+      "answer": 989,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "a",
+          "tool": "read_sensor",
+          "args": [
+            27
+          ]
+        },
+        {
+          "id": "b",
+          "tool": "calibrate",
+          "args": [
+            "$a",
+            7
+          ]
+        },
+        {
+          "id": "c",
+          "tool": "scale",
+          "args": [
+            "$b",
+            3
+          ]
+        },
+        {
+          "id": "d",
+          "tool": "difference",
+          "args": [
+            "$c",
+            128
+          ]
+        },
+        {
+          "id": "e",
+          "tool": "aggregate",
+          "args": [
+            [
+              "$d",
+              94
+            ]
+          ]
+        }
+      ],
+      "oracle_return": "$e"
+    },
+    {
+      "task_id": "chain_d5_10",
+      "kind": "chain",
+      "depth": 5,
+      "width": null,
+      "instruction": "Read sensor 26, calibrate that reading with offset -4, scale the calibrated value by factor 5, subtract baseline 221, then aggregate the result with anchor 18. Report the exact integer final value.",
+      "answer": 1282,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "a",
+          "tool": "read_sensor",
+          "args": [
+            26
+          ]
+        },
+        {
+          "id": "b",
+          "tool": "calibrate",
+          "args": [
+            "$a",
+            -4
+          ]
+        },
+        {
+          "id": "c",
+          "tool": "scale",
+          "args": [
+            "$b",
+            5
+          ]
+        },
+        {
+          "id": "d",
+          "tool": "difference",
+          "args": [
+            "$c",
+            221
+          ]
+        },
+        {
+          "id": "e",
+          "tool": "aggregate",
+          "args": [
+            [
+              "$d",
+              18
+            ]
+          ]
+        }
+      ],
+      "oracle_return": "$e"
+    },
+    {
+      "task_id": "chain_d5_11",
+      "kind": "chain",
+      "depth": 5,
+      "width": null,
+      "instruction": "Read sensor 28, calibrate that reading with offset -10, scale the calibrated value by factor 6, subtract baseline 267, then aggregate the result with anchor 76. Report the exact integer final value.",
+      "answer": 1459,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "a",
+          "tool": "read_sensor",
+          "args": [
+            28
+          ]
+        },
+        {
+          "id": "b",
+          "tool": "calibrate",
+          "args": [
+            "$a",
+            -10
+          ]
+        },
+        {
+          "id": "c",
+          "tool": "scale",
+          "args": [
+            "$b",
+            6
+          ]
+        },
+        {
+          "id": "d",
+          "tool": "difference",
+          "args": [
+            "$c",
+            267
+          ]
+        },
+        {
+          "id": "e",
+          "tool": "aggregate",
+          "args": [
+            [
+              "$d",
+              76
+            ]
+          ]
+        }
+      ],
+      "oracle_return": "$e"
+    },
+    {
+      "task_id": "fanin_w3_00",
+      "kind": "fanin",
+      "depth": null,
+      "width": 3,
+      "instruction": "For these sensor_id:offset pairs [28:-3, 31:1, 34:4], read each sensor, calibrate each reading with its offset, aggregate all calibrated values by summing them, then scale the aggregate by factor 2. Report the exact integer final value.",
+      "answer": 1634,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "r0",
+          "tool": "read_sensor",
+          "args": [
+            28
+          ]
+        },
+        {
+          "id": "c0",
+          "tool": "calibrate",
+          "args": [
+            "$r0",
+            -3
+          ]
+        },
+        {
+          "id": "r1",
+          "tool": "read_sensor",
+          "args": [
+            31
+          ]
+        },
+        {
+          "id": "c1",
+          "tool": "calibrate",
+          "args": [
+            "$r1",
+            1
+          ]
+        },
+        {
+          "id": "r2",
+          "tool": "read_sensor",
+          "args": [
+            34
+          ]
+        },
+        {
+          "id": "c2",
+          "tool": "calibrate",
+          "args": [
+            "$r2",
+            4
+          ]
+        },
+        {
+          "id": "agg",
+          "tool": "aggregate",
+          "args": [
+            [
+              "$c0",
+              "$c1",
+              "$c2"
+            ]
+          ]
+        },
+        {
+          "id": "out",
+          "tool": "scale",
+          "args": [
+            "$agg",
+            2
+          ]
+        }
+      ],
+      "oracle_return": "$out"
+    },
+    {
+      "task_id": "fanin_w3_01",
+      "kind": "fanin",
+      "depth": null,
+      "width": 3,
+      "instruction": "For these sensor_id:offset pairs [41:-3, 44:5, 47:-4], read each sensor, calibrate each reading with its offset, aggregate all calibrated values by summing them, then scale the aggregate by factor 2. Report the exact integer final value.",
+      "answer": 1374,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "r0",
+          "tool": "read_sensor",
+          "args": [
+            41
+          ]
+        },
+        {
+          "id": "c0",
+          "tool": "calibrate",
+          "args": [
+            "$r0",
+            -3
+          ]
+        },
+        {
+          "id": "r1",
+          "tool": "read_sensor",
+          "args": [
+            44
+          ]
+        },
+        {
+          "id": "c1",
+          "tool": "calibrate",
+          "args": [
+            "$r1",
+            5
+          ]
+        },
+        {
+          "id": "r2",
+          "tool": "read_sensor",
+          "args": [
+            47
+          ]
+        },
+        {
+          "id": "c2",
+          "tool": "calibrate",
+          "args": [
+            "$r2",
+            -4
+          ]
+        },
+        {
+          "id": "agg",
+          "tool": "aggregate",
+          "args": [
+            [
+              "$c0",
+              "$c1",
+              "$c2"
+            ]
+          ]
+        },
+        {
+          "id": "out",
+          "tool": "scale",
+          "args": [
+            "$agg",
+            2
+          ]
+        }
+      ],
+      "oracle_return": "$out"
+    },
+    {
+      "task_id": "fanin_w3_02",
+      "kind": "fanin",
+      "depth": null,
+      "width": 3,
+      "instruction": "For these sensor_id:offset pairs [2:1, 5:-3, 8:-3], read each sensor, calibrate each reading with its offset, aggregate all calibrated values by summing them, then scale the aggregate by factor 2. Report the exact integer final value.",
+      "answer": 590,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "r0",
+          "tool": "read_sensor",
+          "args": [
+            2
+          ]
+        },
+        {
+          "id": "c0",
+          "tool": "calibrate",
+          "args": [
+            "$r0",
+            1
+          ]
+        },
+        {
+          "id": "r1",
+          "tool": "read_sensor",
+          "args": [
+            5
+          ]
+        },
+        {
+          "id": "c1",
+          "tool": "calibrate",
+          "args": [
+            "$r1",
+            -3
+          ]
+        },
+        {
+          "id": "r2",
+          "tool": "read_sensor",
+          "args": [
+            8
+          ]
+        },
+        {
+          "id": "c2",
+          "tool": "calibrate",
+          "args": [
+            "$r2",
+            -3
+          ]
+        },
+        {
+          "id": "agg",
+          "tool": "aggregate",
+          "args": [
+            [
+              "$c0",
+              "$c1",
+              "$c2"
+            ]
+          ]
+        },
+        {
+          "id": "out",
+          "tool": "scale",
+          "args": [
+            "$agg",
+            2
+          ]
+        }
+      ],
+      "oracle_return": "$out"
+    },
+    {
+      "task_id": "fanin_w3_03",
+      "kind": "fanin",
+      "depth": null,
+      "width": 3,
+      "instruction": "For these sensor_id:offset pairs [4:5, 7:-1, 10:-2], read each sensor, calibrate each reading with its offset, aggregate all calibrated values by summing them, then scale the aggregate by factor 2. Report the exact integer final value.",
+      "answer": 734,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "r0",
+          "tool": "read_sensor",
+          "args": [
+            4
+          ]
+        },
+        {
+          "id": "c0",
+          "tool": "calibrate",
+          "args": [
+            "$r0",
+            5
+          ]
+        },
+        {
+          "id": "r1",
+          "tool": "read_sensor",
+          "args": [
+            7
+          ]
+        },
+        {
+          "id": "c1",
+          "tool": "calibrate",
+          "args": [
+            "$r1",
+            -1
+          ]
+        },
+        {
+          "id": "r2",
+          "tool": "read_sensor",
+          "args": [
+            10
+          ]
+        },
+        {
+          "id": "c2",
+          "tool": "calibrate",
+          "args": [
+            "$r2",
+            -2
+          ]
+        },
+        {
+          "id": "agg",
+          "tool": "aggregate",
+          "args": [
+            [
+              "$c0",
+              "$c1",
+              "$c2"
+            ]
+          ]
+        },
+        {
+          "id": "out",
+          "tool": "scale",
+          "args": [
+            "$agg",
+            2
+          ]
+        }
+      ],
+      "oracle_return": "$out"
+    },
+    {
+      "task_id": "fanin_w3_04",
+      "kind": "fanin",
+      "depth": null,
+      "width": 3,
+      "instruction": "For these sensor_id:offset pairs [56:3, 59:4, 62:-2], read each sensor, calibrate each reading with its offset, aggregate all calibrated values by summing them, then scale the aggregate by factor 3. Report the exact integer final value.",
+      "answer": 1590,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "r0",
+          "tool": "read_sensor",
+          "args": [
+            56
+          ]
+        },
+        {
+          "id": "c0",
+          "tool": "calibrate",
+          "args": [
+            "$r0",
+            3
+          ]
+        },
+        {
+          "id": "r1",
+          "tool": "read_sensor",
+          "args": [
+            59
+          ]
+        },
+        {
+          "id": "c1",
+          "tool": "calibrate",
+          "args": [
+            "$r1",
+            4
+          ]
+        },
+        {
+          "id": "r2",
+          "tool": "read_sensor",
+          "args": [
+            62
+          ]
+        },
+        {
+          "id": "c2",
+          "tool": "calibrate",
+          "args": [
+            "$r2",
+            -2
+          ]
+        },
+        {
+          "id": "agg",
+          "tool": "aggregate",
+          "args": [
+            [
+              "$c0",
+              "$c1",
+              "$c2"
+            ]
+          ]
+        },
+        {
+          "id": "out",
+          "tool": "scale",
+          "args": [
+            "$agg",
+            3
+          ]
+        }
+      ],
+      "oracle_return": "$out"
+    },
+    {
+      "task_id": "fanin_w3_05",
+      "kind": "fanin",
+      "depth": null,
+      "width": 3,
+      "instruction": "For these sensor_id:offset pairs [42:-5, 45:1, 48:-4], read each sensor, calibrate each reading with its offset, aggregate all calibrated values by summing them, then scale the aggregate by factor 4. Report the exact integer final value.",
+      "answer": 2692,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "r0",
+          "tool": "read_sensor",
+          "args": [
+            42
+          ]
+        },
+        {
+          "id": "c0",
+          "tool": "calibrate",
+          "args": [
+            "$r0",
+            -5
+          ]
+        },
+        {
+          "id": "r1",
+          "tool": "read_sensor",
+          "args": [
+            45
+          ]
+        },
+        {
+          "id": "c1",
+          "tool": "calibrate",
+          "args": [
+            "$r1",
+            1
+          ]
+        },
+        {
+          "id": "r2",
+          "tool": "read_sensor",
+          "args": [
+            48
+          ]
+        },
+        {
+          "id": "c2",
+          "tool": "calibrate",
+          "args": [
+            "$r2",
+            -4
+          ]
+        },
+        {
+          "id": "agg",
+          "tool": "aggregate",
+          "args": [
+            [
+              "$c0",
+              "$c1",
+              "$c2"
+            ]
+          ]
+        },
+        {
+          "id": "out",
+          "tool": "scale",
+          "args": [
+            "$agg",
+            4
+          ]
+        }
+      ],
+      "oracle_return": "$out"
+    },
+    {
+      "task_id": "fanin_w3_06",
+      "kind": "fanin",
+      "depth": null,
+      "width": 3,
+      "instruction": "For these sensor_id:offset pairs [23:3, 26:3, 29:5], read each sensor, calibrate each reading with its offset, aggregate all calibrated values by summing them, then scale the aggregate by factor 4. Report the exact integer final value.",
+      "answer": 3804,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "r0",
+          "tool": "read_sensor",
+          "args": [
+            23
+          ]
+        },
+        {
+          "id": "c0",
+          "tool": "calibrate",
+          "args": [
+            "$r0",
+            3
+          ]
+        },
+        {
+          "id": "r1",
+          "tool": "read_sensor",
+          "args": [
+            26
+          ]
+        },
+        {
+          "id": "c1",
+          "tool": "calibrate",
+          "args": [
+            "$r1",
+            3
+          ]
+        },
+        {
+          "id": "r2",
+          "tool": "read_sensor",
+          "args": [
+            29
+          ]
+        },
+        {
+          "id": "c2",
+          "tool": "calibrate",
+          "args": [
+            "$r2",
+            5
+          ]
+        },
+        {
+          "id": "agg",
+          "tool": "aggregate",
+          "args": [
+            [
+              "$c0",
+              "$c1",
+              "$c2"
+            ]
+          ]
+        },
+        {
+          "id": "out",
+          "tool": "scale",
+          "args": [
+            "$agg",
+            4
+          ]
+        }
+      ],
+      "oracle_return": "$out"
+    },
+    {
+      "task_id": "fanin_w3_07",
+      "kind": "fanin",
+      "depth": null,
+      "width": 3,
+      "instruction": "For these sensor_id:offset pairs [54:3, 57:2, 60:-2], read each sensor, calibrate each reading with its offset, aggregate all calibrated values by summing them, then scale the aggregate by factor 3. Report the exact integer final value.",
+      "answer": 2178,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "r0",
+          "tool": "read_sensor",
+          "args": [
+            54
+          ]
+        },
+        {
+          "id": "c0",
+          "tool": "calibrate",
+          "args": [
+            "$r0",
+            3
+          ]
+        },
+        {
+          "id": "r1",
+          "tool": "read_sensor",
+          "args": [
+            57
+          ]
+        },
+        {
+          "id": "c1",
+          "tool": "calibrate",
+          "args": [
+            "$r1",
+            2
+          ]
+        },
+        {
+          "id": "r2",
+          "tool": "read_sensor",
+          "args": [
+            60
+          ]
+        },
+        {
+          "id": "c2",
+          "tool": "calibrate",
+          "args": [
+            "$r2",
+            -2
+          ]
+        },
+        {
+          "id": "agg",
+          "tool": "aggregate",
+          "args": [
+            [
+              "$c0",
+              "$c1",
+              "$c2"
+            ]
+          ]
+        },
+        {
+          "id": "out",
+          "tool": "scale",
+          "args": [
+            "$agg",
+            3
+          ]
+        }
+      ],
+      "oracle_return": "$out"
+    },
+    {
+      "task_id": "fanin_w3_08",
+      "kind": "fanin",
+      "depth": null,
+      "width": 3,
+      "instruction": "For these sensor_id:offset pairs [17:1, 20:0, 23:-4], read each sensor, calibrate each reading with its offset, aggregate all calibrated values by summing them, then scale the aggregate by factor 3. Report the exact integer final value.",
+      "answer": 1905,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "r0",
+          "tool": "read_sensor",
+          "args": [
+            17
+          ]
+        },
+        {
+          "id": "c0",
+          "tool": "calibrate",
+          "args": [
+            "$r0",
+            1
+          ]
+        },
+        {
+          "id": "r1",
+          "tool": "read_sensor",
+          "args": [
+            20
+          ]
+        },
+        {
+          "id": "c1",
+          "tool": "calibrate",
+          "args": [
+            "$r1",
+            0
+          ]
+        },
+        {
+          "id": "r2",
+          "tool": "read_sensor",
+          "args": [
+            23
+          ]
+        },
+        {
+          "id": "c2",
+          "tool": "calibrate",
+          "args": [
+            "$r2",
+            -4
+          ]
+        },
+        {
+          "id": "agg",
+          "tool": "aggregate",
+          "args": [
+            [
+              "$c0",
+              "$c1",
+              "$c2"
+            ]
+          ]
+        },
+        {
+          "id": "out",
+          "tool": "scale",
+          "args": [
+            "$agg",
+            3
+          ]
+        }
+      ],
+      "oracle_return": "$out"
+    },
+    {
+      "task_id": "fanin_w3_09",
+      "kind": "fanin",
+      "depth": null,
+      "width": 3,
+      "instruction": "For these sensor_id:offset pairs [46:2, 49:-4, 52:3], read each sensor, calibrate each reading with its offset, aggregate all calibrated values by summing them, then scale the aggregate by factor 5. Report the exact integer final value.",
+      "answer": 3035,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "r0",
+          "tool": "read_sensor",
+          "args": [
+            46
+          ]
+        },
+        {
+          "id": "c0",
+          "tool": "calibrate",
+          "args": [
+            "$r0",
+            2
+          ]
+        },
+        {
+          "id": "r1",
+          "tool": "read_sensor",
+          "args": [
+            49
+          ]
+        },
+        {
+          "id": "c1",
+          "tool": "calibrate",
+          "args": [
+            "$r1",
+            -4
+          ]
+        },
+        {
+          "id": "r2",
+          "tool": "read_sensor",
+          "args": [
+            52
+          ]
+        },
+        {
+          "id": "c2",
+          "tool": "calibrate",
+          "args": [
+            "$r2",
+            3
+          ]
+        },
+        {
+          "id": "agg",
+          "tool": "aggregate",
+          "args": [
+            [
+              "$c0",
+              "$c1",
+              "$c2"
+            ]
+          ]
+        },
+        {
+          "id": "out",
+          "tool": "scale",
+          "args": [
+            "$agg",
+            5
+          ]
+        }
+      ],
+      "oracle_return": "$out"
+    },
+    {
+      "task_id": "fanin_w3_10",
+      "kind": "fanin",
+      "depth": null,
+      "width": 3,
+      "instruction": "For these sensor_id:offset pairs [3:5, 6:5, 9:-4], read each sensor, calibrate each reading with its offset, aggregate all calibrated values by summing them, then scale the aggregate by factor 2. Report the exact integer final value.",
+      "answer": 692,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "r0",
+          "tool": "read_sensor",
+          "args": [
+            3
+          ]
+        },
+        {
+          "id": "c0",
+          "tool": "calibrate",
+          "args": [
+            "$r0",
+            5
+          ]
+        },
+        {
+          "id": "r1",
+          "tool": "read_sensor",
+          "args": [
+            6
+          ]
+        },
+        {
+          "id": "c1",
+          "tool": "calibrate",
+          "args": [
+            "$r1",
+            5
+          ]
+        },
+        {
+          "id": "r2",
+          "tool": "read_sensor",
+          "args": [
+            9
+          ]
+        },
+        {
+          "id": "c2",
+          "tool": "calibrate",
+          "args": [
+            "$r2",
+            -4
+          ]
+        },
+        {
+          "id": "agg",
+          "tool": "aggregate",
+          "args": [
+            [
+              "$c0",
+              "$c1",
+              "$c2"
+            ]
+          ]
+        },
+        {
+          "id": "out",
+          "tool": "scale",
+          "args": [
+            "$agg",
+            2
+          ]
+        }
+      ],
+      "oracle_return": "$out"
+    },
+    {
+      "task_id": "fanin_w3_11",
+      "kind": "fanin",
+      "depth": null,
+      "width": 3,
+      "instruction": "For these sensor_id:offset pairs [20:2, 23:-4, 26:-2], read each sensor, calibrate each reading with its offset, aggregate all calibrated values by summing them, then scale the aggregate by factor 4. Report the exact integer final value.",
+      "answer": 3496,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "r0",
+          "tool": "read_sensor",
+          "args": [
+            20
+          ]
+        },
+        {
+          "id": "c0",
+          "tool": "calibrate",
+          "args": [
+            "$r0",
+            2
+          ]
+        },
+        {
+          "id": "r1",
+          "tool": "read_sensor",
+          "args": [
+            23
+          ]
+        },
+        {
+          "id": "c1",
+          "tool": "calibrate",
+          "args": [
+            "$r1",
+            -4
+          ]
+        },
+        {
+          "id": "r2",
+          "tool": "read_sensor",
+          "args": [
+            26
+          ]
+        },
+        {
+          "id": "c2",
+          "tool": "calibrate",
+          "args": [
+            "$r2",
+            -2
+          ]
+        },
+        {
+          "id": "agg",
+          "tool": "aggregate",
+          "args": [
+            [
+              "$c0",
+              "$c1",
+              "$c2"
+            ]
+          ]
+        },
+        {
+          "id": "out",
+          "tool": "scale",
+          "args": [
+            "$agg",
+            4
+          ]
+        }
+      ],
+      "oracle_return": "$out"
+    },
+    {
+      "task_id": "fanin_w5_00",
+      "kind": "fanin",
+      "depth": null,
+      "width": 5,
+      "instruction": "For these sensor_id:offset pairs [10:0, 13:-1, 16:1, 19:-5, 22:5], read each sensor, calibrate each reading with its offset, aggregate all calibrated values by summing them, then scale the aggregate by factor 5. Report the exact integer final value.",
+      "answer": 4840,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "r0",
+          "tool": "read_sensor",
+          "args": [
+            10
+          ]
+        },
+        {
+          "id": "c0",
+          "tool": "calibrate",
+          "args": [
+            "$r0",
+            0
+          ]
+        },
+        {
+          "id": "r1",
+          "tool": "read_sensor",
+          "args": [
+            13
+          ]
+        },
+        {
+          "id": "c1",
+          "tool": "calibrate",
+          "args": [
+            "$r1",
+            -1
+          ]
+        },
+        {
+          "id": "r2",
+          "tool": "read_sensor",
+          "args": [
+            16
+          ]
+        },
+        {
+          "id": "c2",
+          "tool": "calibrate",
+          "args": [
+            "$r2",
+            1
+          ]
+        },
+        {
+          "id": "r3",
+          "tool": "read_sensor",
+          "args": [
+            19
+          ]
+        },
+        {
+          "id": "c3",
+          "tool": "calibrate",
+          "args": [
+            "$r3",
+            -5
+          ]
+        },
+        {
+          "id": "r4",
+          "tool": "read_sensor",
+          "args": [
+            22
+          ]
+        },
+        {
+          "id": "c4",
+          "tool": "calibrate",
+          "args": [
+            "$r4",
+            5
+          ]
+        },
+        {
+          "id": "agg",
+          "tool": "aggregate",
+          "args": [
+            [
+              "$c0",
+              "$c1",
+              "$c2",
+              "$c3",
+              "$c4"
+            ]
+          ]
+        },
+        {
+          "id": "out",
+          "tool": "scale",
+          "args": [
+            "$agg",
+            5
+          ]
+        }
+      ],
+      "oracle_return": "$out"
+    },
+    {
+      "task_id": "fanin_w5_01",
+      "kind": "fanin",
+      "depth": null,
+      "width": 5,
+      "instruction": "For these sensor_id:offset pairs [45:4, 48:3, 51:-3, 54:3, 57:-2], read each sensor, calibrate each reading with its offset, aggregate all calibrated values by summing them, then scale the aggregate by factor 2. Report the exact integer final value.",
+      "answer": 2340,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "r0",
+          "tool": "read_sensor",
+          "args": [
+            45
+          ]
+        },
+        {
+          "id": "c0",
+          "tool": "calibrate",
+          "args": [
+            "$r0",
+            4
+          ]
+        },
+        {
+          "id": "r1",
+          "tool": "read_sensor",
+          "args": [
+            48
+          ]
+        },
+        {
+          "id": "c1",
+          "tool": "calibrate",
+          "args": [
+            "$r1",
+            3
+          ]
+        },
+        {
+          "id": "r2",
+          "tool": "read_sensor",
+          "args": [
+            51
+          ]
+        },
+        {
+          "id": "c2",
+          "tool": "calibrate",
+          "args": [
+            "$r2",
+            -3
+          ]
+        },
+        {
+          "id": "r3",
+          "tool": "read_sensor",
+          "args": [
+            54
+          ]
+        },
+        {
+          "id": "c3",
+          "tool": "calibrate",
+          "args": [
+            "$r3",
+            3
+          ]
+        },
+        {
+          "id": "r4",
+          "tool": "read_sensor",
+          "args": [
+            57
+          ]
+        },
+        {
+          "id": "c4",
+          "tool": "calibrate",
+          "args": [
+            "$r4",
+            -2
+          ]
+        },
+        {
+          "id": "agg",
+          "tool": "aggregate",
+          "args": [
+            [
+              "$c0",
+              "$c1",
+              "$c2",
+              "$c3",
+              "$c4"
+            ]
+          ]
+        },
+        {
+          "id": "out",
+          "tool": "scale",
+          "args": [
+            "$agg",
+            2
+          ]
+        }
+      ],
+      "oracle_return": "$out"
+    },
+    {
+      "task_id": "fanin_w5_02",
+      "kind": "fanin",
+      "depth": null,
+      "width": 5,
+      "instruction": "For these sensor_id:offset pairs [23:0, 26:-5, 29:5, 32:-5, 35:1], read each sensor, calibrate each reading with its offset, aggregate all calibrated values by summing them, then scale the aggregate by factor 4. Report the exact integer final value.",
+      "answer": 5188,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "r0",
+          "tool": "read_sensor",
+          "args": [
+            23
+          ]
+        },
+        {
+          "id": "c0",
+          "tool": "calibrate",
+          "args": [
+            "$r0",
+            0
+          ]
+        },
+        {
+          "id": "r1",
+          "tool": "read_sensor",
+          "args": [
+            26
+          ]
+        },
+        {
+          "id": "c1",
+          "tool": "calibrate",
+          "args": [
+            "$r1",
+            -5
+          ]
+        },
+        {
+          "id": "r2",
+          "tool": "read_sensor",
+          "args": [
+            29
+          ]
+        },
+        {
+          "id": "c2",
+          "tool": "calibrate",
+          "args": [
+            "$r2",
+            5
+          ]
+        },
+        {
+          "id": "r3",
+          "tool": "read_sensor",
+          "args": [
+            32
+          ]
+        },
+        {
+          "id": "c3",
+          "tool": "calibrate",
+          "args": [
+            "$r3",
+            -5
+          ]
+        },
+        {
+          "id": "r4",
+          "tool": "read_sensor",
+          "args": [
+            35
+          ]
+        },
+        {
+          "id": "c4",
+          "tool": "calibrate",
+          "args": [
+            "$r4",
+            1
+          ]
+        },
+        {
+          "id": "agg",
+          "tool": "aggregate",
+          "args": [
+            [
+              "$c0",
+              "$c1",
+              "$c2",
+              "$c3",
+              "$c4"
+            ]
+          ]
+        },
+        {
+          "id": "out",
+          "tool": "scale",
+          "args": [
+            "$agg",
+            4
+          ]
+        }
+      ],
+      "oracle_return": "$out"
+    },
+    {
+      "task_id": "fanin_w5_03",
+      "kind": "fanin",
+      "depth": null,
+      "width": 5,
+      "instruction": "For these sensor_id:offset pairs [13:4, 16:5, 19:4, 22:0, 25:5], read each sensor, calibrate each reading with its offset, aggregate all calibrated values by summing them, then scale the aggregate by factor 4. Report the exact integer final value.",
+      "answer": 4512,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "r0",
+          "tool": "read_sensor",
+          "args": [
+            13
+          ]
+        },
+        {
+          "id": "c0",
+          "tool": "calibrate",
+          "args": [
+            "$r0",
+            4
+          ]
+        },
+        {
+          "id": "r1",
+          "tool": "read_sensor",
+          "args": [
+            16
+          ]
+        },
+        {
+          "id": "c1",
+          "tool": "calibrate",
+          "args": [
+            "$r1",
+            5
+          ]
+        },
+        {
+          "id": "r2",
+          "tool": "read_sensor",
+          "args": [
+            19
+          ]
+        },
+        {
+          "id": "c2",
+          "tool": "calibrate",
+          "args": [
+            "$r2",
+            4
+          ]
+        },
+        {
+          "id": "r3",
+          "tool": "read_sensor",
+          "args": [
+            22
+          ]
+        },
+        {
+          "id": "c3",
+          "tool": "calibrate",
+          "args": [
+            "$r3",
+            0
+          ]
+        },
+        {
+          "id": "r4",
+          "tool": "read_sensor",
+          "args": [
+            25
+          ]
+        },
+        {
+          "id": "c4",
+          "tool": "calibrate",
+          "args": [
+            "$r4",
+            5
+          ]
+        },
+        {
+          "id": "agg",
+          "tool": "aggregate",
+          "args": [
+            [
+              "$c0",
+              "$c1",
+              "$c2",
+              "$c3",
+              "$c4"
+            ]
+          ]
+        },
+        {
+          "id": "out",
+          "tool": "scale",
+          "args": [
+            "$agg",
+            4
+          ]
+        }
+      ],
+      "oracle_return": "$out"
+    },
+    {
+      "task_id": "fanin_w5_04",
+      "kind": "fanin",
+      "depth": null,
+      "width": 5,
+      "instruction": "For these sensor_id:offset pairs [55:3, 58:-1, 61:-3, 0:-1, 3:-4], read each sensor, calibrate each reading with its offset, aggregate all calibrated values by summing them, then scale the aggregate by factor 3. Report the exact integer final value.",
+      "answer": 3471,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "r0",
+          "tool": "read_sensor",
+          "args": [
+            55
+          ]
+        },
+        {
+          "id": "c0",
+          "tool": "calibrate",
+          "args": [
+            "$r0",
+            3
+          ]
+        },
+        {
+          "id": "r1",
+          "tool": "read_sensor",
+          "args": [
+            58
+          ]
+        },
+        {
+          "id": "c1",
+          "tool": "calibrate",
+          "args": [
+            "$r1",
+            -1
+          ]
+        },
+        {
+          "id": "r2",
+          "tool": "read_sensor",
+          "args": [
+            61
+          ]
+        },
+        {
+          "id": "c2",
+          "tool": "calibrate",
+          "args": [
+            "$r2",
+            -3
+          ]
+        },
+        {
+          "id": "r3",
+          "tool": "read_sensor",
+          "args": [
+            0
+          ]
+        },
+        {
+          "id": "c3",
+          "tool": "calibrate",
+          "args": [
+            "$r3",
+            -1
+          ]
+        },
+        {
+          "id": "r4",
+          "tool": "read_sensor",
+          "args": [
+            3
+          ]
+        },
+        {
+          "id": "c4",
+          "tool": "calibrate",
+          "args": [
+            "$r4",
+            -4
+          ]
+        },
+        {
+          "id": "agg",
+          "tool": "aggregate",
+          "args": [
+            [
+              "$c0",
+              "$c1",
+              "$c2",
+              "$c3",
+              "$c4"
+            ]
+          ]
+        },
+        {
+          "id": "out",
+          "tool": "scale",
+          "args": [
+            "$agg",
+            3
+          ]
+        }
+      ],
+      "oracle_return": "$out"
+    },
+    {
+      "task_id": "fanin_w5_05",
+      "kind": "fanin",
+      "depth": null,
+      "width": 5,
+      "instruction": "For these sensor_id:offset pairs [5:1, 8:1, 11:-3, 14:2, 17:1], read each sensor, calibrate each reading with its offset, aggregate all calibrated values by summing them, then scale the aggregate by factor 3. Report the exact integer final value.",
+      "answer": 1902,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "r0",
+          "tool": "read_sensor",
+          "args": [
+            5
+          ]
+        },
+        {
+          "id": "c0",
+          "tool": "calibrate",
+          "args": [
+            "$r0",
+            1
+          ]
+        },
+        {
+          "id": "r1",
+          "tool": "read_sensor",
+          "args": [
+            8
+          ]
+        },
+        {
+          "id": "c1",
+          "tool": "calibrate",
+          "args": [
+            "$r1",
+            1
+          ]
+        },
+        {
+          "id": "r2",
+          "tool": "read_sensor",
+          "args": [
+            11
+          ]
+        },
+        {
+          "id": "c2",
+          "tool": "calibrate",
+          "args": [
+            "$r2",
+            -3
+          ]
+        },
+        {
+          "id": "r3",
+          "tool": "read_sensor",
+          "args": [
+            14
+          ]
+        },
+        {
+          "id": "c3",
+          "tool": "calibrate",
+          "args": [
+            "$r3",
+            2
+          ]
+        },
+        {
+          "id": "r4",
+          "tool": "read_sensor",
+          "args": [
+            17
+          ]
+        },
+        {
+          "id": "c4",
+          "tool": "calibrate",
+          "args": [
+            "$r4",
+            1
+          ]
+        },
+        {
+          "id": "agg",
+          "tool": "aggregate",
+          "args": [
+            [
+              "$c0",
+              "$c1",
+              "$c2",
+              "$c3",
+              "$c4"
+            ]
+          ]
+        },
+        {
+          "id": "out",
+          "tool": "scale",
+          "args": [
+            "$agg",
+            3
+          ]
+        }
+      ],
+      "oracle_return": "$out"
+    },
+    {
+      "task_id": "fanin_w5_06",
+      "kind": "fanin",
+      "depth": null,
+      "width": 5,
+      "instruction": "For these sensor_id:offset pairs [2:0, 5:5, 8:-4, 11:5, 14:5], read each sensor, calibrate each reading with its offset, aggregate all calibrated values by summing them, then scale the aggregate by factor 5. Report the exact integer final value.",
+      "answer": 3380,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "r0",
+          "tool": "read_sensor",
+          "args": [
+            2
+          ]
+        },
+        {
+          "id": "c0",
+          "tool": "calibrate",
+          "args": [
+            "$r0",
+            0
+          ]
+        },
+        {
+          "id": "r1",
+          "tool": "read_sensor",
+          "args": [
+            5
+          ]
+        },
+        {
+          "id": "c1",
+          "tool": "calibrate",
+          "args": [
+            "$r1",
+            5
+          ]
+        },
+        {
+          "id": "r2",
+          "tool": "read_sensor",
+          "args": [
+            8
+          ]
+        },
+        {
+          "id": "c2",
+          "tool": "calibrate",
+          "args": [
+            "$r2",
+            -4
+          ]
+        },
+        {
+          "id": "r3",
+          "tool": "read_sensor",
+          "args": [
+            11
+          ]
+        },
+        {
+          "id": "c3",
+          "tool": "calibrate",
+          "args": [
+            "$r3",
+            5
+          ]
+        },
+        {
+          "id": "r4",
+          "tool": "read_sensor",
+          "args": [
+            14
+          ]
+        },
+        {
+          "id": "c4",
+          "tool": "calibrate",
+          "args": [
+            "$r4",
+            5
+          ]
+        },
+        {
+          "id": "agg",
+          "tool": "aggregate",
+          "args": [
+            [
+              "$c0",
+              "$c1",
+              "$c2",
+              "$c3",
+              "$c4"
+            ]
+          ]
+        },
+        {
+          "id": "out",
+          "tool": "scale",
+          "args": [
+            "$agg",
+            5
+          ]
+        }
+      ],
+      "oracle_return": "$out"
+    },
+    {
+      "task_id": "fanin_w5_07",
+      "kind": "fanin",
+      "depth": null,
+      "width": 5,
+      "instruction": "For these sensor_id:offset pairs [55:4, 58:-4, 61:5, 0:-5, 3:4], read each sensor, calibrate each reading with its offset, aggregate all calibrated values by summing them, then scale the aggregate by factor 4. Report the exact integer final value.",
+      "answer": 4668,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "r0",
+          "tool": "read_sensor",
+          "args": [
+            55
+          ]
+        },
+        {
+          "id": "c0",
+          "tool": "calibrate",
+          "args": [
+            "$r0",
+            4
+          ]
+        },
+        {
+          "id": "r1",
+          "tool": "read_sensor",
+          "args": [
+            58
+          ]
+        },
+        {
+          "id": "c1",
+          "tool": "calibrate",
+          "args": [
+            "$r1",
+            -4
+          ]
+        },
+        {
+          "id": "r2",
+          "tool": "read_sensor",
+          "args": [
+            61
+          ]
+        },
+        {
+          "id": "c2",
+          "tool": "calibrate",
+          "args": [
+            "$r2",
+            5
+          ]
+        },
+        {
+          "id": "r3",
+          "tool": "read_sensor",
+          "args": [
+            0
+          ]
+        },
+        {
+          "id": "c3",
+          "tool": "calibrate",
+          "args": [
+            "$r3",
+            -5
+          ]
+        },
+        {
+          "id": "r4",
+          "tool": "read_sensor",
+          "args": [
+            3
+          ]
+        },
+        {
+          "id": "c4",
+          "tool": "calibrate",
+          "args": [
+            "$r4",
+            4
+          ]
+        },
+        {
+          "id": "agg",
+          "tool": "aggregate",
+          "args": [
+            [
+              "$c0",
+              "$c1",
+              "$c2",
+              "$c3",
+              "$c4"
+            ]
+          ]
+        },
+        {
+          "id": "out",
+          "tool": "scale",
+          "args": [
+            "$agg",
+            4
+          ]
+        }
+      ],
+      "oracle_return": "$out"
+    },
+    {
+      "task_id": "fanin_w5_08",
+      "kind": "fanin",
+      "depth": null,
+      "width": 5,
+      "instruction": "For these sensor_id:offset pairs [54:-4, 57:-3, 60:1, 63:-5, 2:1], read each sensor, calibrate each reading with its offset, aggregate all calibrated values by summing them, then scale the aggregate by factor 2. Report the exact integer final value.",
+      "answer": 2008,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "r0",
+          "tool": "read_sensor",
+          "args": [
+            54
+          ]
+        },
+        {
+          "id": "c0",
+          "tool": "calibrate",
+          "args": [
+            "$r0",
+            -4
+          ]
+        },
+        {
+          "id": "r1",
+          "tool": "read_sensor",
+          "args": [
+            57
+          ]
+        },
+        {
+          "id": "c1",
+          "tool": "calibrate",
+          "args": [
+            "$r1",
+            -3
+          ]
+        },
+        {
+          "id": "r2",
+          "tool": "read_sensor",
+          "args": [
+            60
+          ]
+        },
+        {
+          "id": "c2",
+          "tool": "calibrate",
+          "args": [
+            "$r2",
+            1
+          ]
+        },
+        {
+          "id": "r3",
+          "tool": "read_sensor",
+          "args": [
+            63
+          ]
+        },
+        {
+          "id": "c3",
+          "tool": "calibrate",
+          "args": [
+            "$r3",
+            -5
+          ]
+        },
+        {
+          "id": "r4",
+          "tool": "read_sensor",
+          "args": [
+            2
+          ]
+        },
+        {
+          "id": "c4",
+          "tool": "calibrate",
+          "args": [
+            "$r4",
+            1
+          ]
+        },
+        {
+          "id": "agg",
+          "tool": "aggregate",
+          "args": [
+            [
+              "$c0",
+              "$c1",
+              "$c2",
+              "$c3",
+              "$c4"
+            ]
+          ]
+        },
+        {
+          "id": "out",
+          "tool": "scale",
+          "args": [
+            "$agg",
+            2
+          ]
+        }
+      ],
+      "oracle_return": "$out"
+    },
+    {
+      "task_id": "fanin_w5_09",
+      "kind": "fanin",
+      "depth": null,
+      "width": 5,
+      "instruction": "For these sensor_id:offset pairs [21:5, 24:2, 27:-3, 30:4, 33:2], read each sensor, calibrate each reading with its offset, aggregate all calibrated values by summing them, then scale the aggregate by factor 5. Report the exact integer final value.",
+      "answer": 5115,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "r0",
+          "tool": "read_sensor",
+          "args": [
+            21
+          ]
+        },
+        {
+          "id": "c0",
+          "tool": "calibrate",
+          "args": [
+            "$r0",
+            5
+          ]
+        },
+        {
+          "id": "r1",
+          "tool": "read_sensor",
+          "args": [
+            24
+          ]
+        },
+        {
+          "id": "c1",
+          "tool": "calibrate",
+          "args": [
+            "$r1",
+            2
+          ]
+        },
+        {
+          "id": "r2",
+          "tool": "read_sensor",
+          "args": [
+            27
+          ]
+        },
+        {
+          "id": "c2",
+          "tool": "calibrate",
+          "args": [
+            "$r2",
+            -3
+          ]
+        },
+        {
+          "id": "r3",
+          "tool": "read_sensor",
+          "args": [
+            30
+          ]
+        },
+        {
+          "id": "c3",
+          "tool": "calibrate",
+          "args": [
+            "$r3",
+            4
+          ]
+        },
+        {
+          "id": "r4",
+          "tool": "read_sensor",
+          "args": [
+            33
+          ]
+        },
+        {
+          "id": "c4",
+          "tool": "calibrate",
+          "args": [
+            "$r4",
+            2
+          ]
+        },
+        {
+          "id": "agg",
+          "tool": "aggregate",
+          "args": [
+            [
+              "$c0",
+              "$c1",
+              "$c2",
+              "$c3",
+              "$c4"
+            ]
+          ]
+        },
+        {
+          "id": "out",
+          "tool": "scale",
+          "args": [
+            "$agg",
+            5
+          ]
+        }
+      ],
+      "oracle_return": "$out"
+    },
+    {
+      "task_id": "fanin_w5_10",
+      "kind": "fanin",
+      "depth": null,
+      "width": 5,
+      "instruction": "For these sensor_id:offset pairs [57:0, 60:5, 63:1, 2:-4, 5:-2], read each sensor, calibrate each reading with its offset, aggregate all calibrated values by summing them, then scale the aggregate by factor 3. Report the exact integer final value.",
+      "answer": 2382,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "r0",
+          "tool": "read_sensor",
+          "args": [
+            57
+          ]
+        },
+        {
+          "id": "c0",
+          "tool": "calibrate",
+          "args": [
+            "$r0",
+            0
+          ]
+        },
+        {
+          "id": "r1",
+          "tool": "read_sensor",
+          "args": [
+            60
+          ]
+        },
+        {
+          "id": "c1",
+          "tool": "calibrate",
+          "args": [
+            "$r1",
+            5
+          ]
+        },
+        {
+          "id": "r2",
+          "tool": "read_sensor",
+          "args": [
+            63
+          ]
+        },
+        {
+          "id": "c2",
+          "tool": "calibrate",
+          "args": [
+            "$r2",
+            1
+          ]
+        },
+        {
+          "id": "r3",
+          "tool": "read_sensor",
+          "args": [
+            2
+          ]
+        },
+        {
+          "id": "c3",
+          "tool": "calibrate",
+          "args": [
+            "$r3",
+            -4
+          ]
+        },
+        {
+          "id": "r4",
+          "tool": "read_sensor",
+          "args": [
+            5
+          ]
+        },
+        {
+          "id": "c4",
+          "tool": "calibrate",
+          "args": [
+            "$r4",
+            -2
+          ]
+        },
+        {
+          "id": "agg",
+          "tool": "aggregate",
+          "args": [
+            [
+              "$c0",
+              "$c1",
+              "$c2",
+              "$c3",
+              "$c4"
+            ]
+          ]
+        },
+        {
+          "id": "out",
+          "tool": "scale",
+          "args": [
+            "$agg",
+            3
+          ]
+        }
+      ],
+      "oracle_return": "$out"
+    },
+    {
+      "task_id": "fanin_w5_11",
+      "kind": "fanin",
+      "depth": null,
+      "width": 5,
+      "instruction": "For these sensor_id:offset pairs [25:-4, 28:-1, 31:-3, 34:1, 37:1], read each sensor, calibrate each reading with its offset, aggregate all calibrated values by summing them, then scale the aggregate by factor 5. Report the exact integer final value.",
+      "answer": 6355,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "r0",
+          "tool": "read_sensor",
+          "args": [
+            25
+          ]
+        },
+        {
+          "id": "c0",
+          "tool": "calibrate",
+          "args": [
+            "$r0",
+            -4
+          ]
+        },
+        {
+          "id": "r1",
+          "tool": "read_sensor",
+          "args": [
+            28
+          ]
+        },
+        {
+          "id": "c1",
+          "tool": "calibrate",
+          "args": [
+            "$r1",
+            -1
+          ]
+        },
+        {
+          "id": "r2",
+          "tool": "read_sensor",
+          "args": [
+            31
+          ]
+        },
+        {
+          "id": "c2",
+          "tool": "calibrate",
+          "args": [
+            "$r2",
+            -3
+          ]
+        },
+        {
+          "id": "r3",
+          "tool": "read_sensor",
+          "args": [
+            34
+          ]
+        },
+        {
+          "id": "c3",
+          "tool": "calibrate",
+          "args": [
+            "$r3",
+            1
+          ]
+        },
+        {
+          "id": "r4",
+          "tool": "read_sensor",
+          "args": [
+            37
+          ]
+        },
+        {
+          "id": "c4",
+          "tool": "calibrate",
+          "args": [
+            "$r4",
+            1
+          ]
+        },
+        {
+          "id": "agg",
+          "tool": "aggregate",
+          "args": [
+            [
+              "$c0",
+              "$c1",
+              "$c2",
+              "$c3",
+              "$c4"
+            ]
+          ]
+        },
+        {
+          "id": "out",
+          "tool": "scale",
+          "args": [
+            "$agg",
+            5
+          ]
+        }
+      ],
+      "oracle_return": "$out"
+    },
+    {
+      "task_id": "fanin_w7_00",
+      "kind": "fanin",
+      "depth": null,
+      "width": 7,
+      "instruction": "For these sensor_id:offset pairs [0:-4, 3:4, 6:0, 9:-4, 12:4, 15:2, 18:-2], read each sensor, calibrate each reading with its offset, aggregate all calibrated values by summing them, then scale the aggregate by factor 3. Report the exact integer final value.",
+      "answer": 2490,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "r0",
+          "tool": "read_sensor",
+          "args": [
+            0
+          ]
+        },
+        {
+          "id": "c0",
+          "tool": "calibrate",
+          "args": [
+            "$r0",
+            -4
+          ]
+        },
+        {
+          "id": "r1",
+          "tool": "read_sensor",
+          "args": [
+            3
+          ]
+        },
+        {
+          "id": "c1",
+          "tool": "calibrate",
+          "args": [
+            "$r1",
+            4
+          ]
+        },
+        {
+          "id": "r2",
+          "tool": "read_sensor",
+          "args": [
+            6
+          ]
+        },
+        {
+          "id": "c2",
+          "tool": "calibrate",
+          "args": [
+            "$r2",
+            0
+          ]
+        },
+        {
+          "id": "r3",
+          "tool": "read_sensor",
+          "args": [
+            9
+          ]
+        },
+        {
+          "id": "c3",
+          "tool": "calibrate",
+          "args": [
+            "$r3",
+            -4
+          ]
+        },
+        {
+          "id": "r4",
+          "tool": "read_sensor",
+          "args": [
+            12
+          ]
+        },
+        {
+          "id": "c4",
+          "tool": "calibrate",
+          "args": [
+            "$r4",
+            4
+          ]
+        },
+        {
+          "id": "r5",
+          "tool": "read_sensor",
+          "args": [
+            15
+          ]
+        },
+        {
+          "id": "c5",
+          "tool": "calibrate",
+          "args": [
+            "$r5",
+            2
+          ]
+        },
+        {
+          "id": "r6",
+          "tool": "read_sensor",
+          "args": [
+            18
+          ]
+        },
+        {
+          "id": "c6",
+          "tool": "calibrate",
+          "args": [
+            "$r6",
+            -2
+          ]
+        },
+        {
+          "id": "agg",
+          "tool": "aggregate",
+          "args": [
+            [
+              "$c0",
+              "$c1",
+              "$c2",
+              "$c3",
+              "$c4",
+              "$c5",
+              "$c6"
+            ]
+          ]
+        },
+        {
+          "id": "out",
+          "tool": "scale",
+          "args": [
+            "$agg",
+            3
+          ]
+        }
+      ],
+      "oracle_return": "$out"
+    },
+    {
+      "task_id": "fanin_w7_01",
+      "kind": "fanin",
+      "depth": null,
+      "width": 7,
+      "instruction": "For these sensor_id:offset pairs [1:5, 4:-3, 7:-4, 10:-5, 13:4, 16:-4, 19:3], read each sensor, calibrate each reading with its offset, aggregate all calibrated values by summing them, then scale the aggregate by factor 2. Report the exact integer final value.",
+      "answer": 2646,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "r0",
+          "tool": "read_sensor",
+          "args": [
+            1
+          ]
+        },
+        {
+          "id": "c0",
+          "tool": "calibrate",
+          "args": [
+            "$r0",
+            5
+          ]
+        },
+        {
+          "id": "r1",
+          "tool": "read_sensor",
+          "args": [
+            4
+          ]
+        },
+        {
+          "id": "c1",
+          "tool": "calibrate",
+          "args": [
+            "$r1",
+            -3
+          ]
+        },
+        {
+          "id": "r2",
+          "tool": "read_sensor",
+          "args": [
+            7
+          ]
+        },
+        {
+          "id": "c2",
+          "tool": "calibrate",
+          "args": [
+            "$r2",
+            -4
+          ]
+        },
+        {
+          "id": "r3",
+          "tool": "read_sensor",
+          "args": [
+            10
+          ]
+        },
+        {
+          "id": "c3",
+          "tool": "calibrate",
+          "args": [
+            "$r3",
+            -5
+          ]
+        },
+        {
+          "id": "r4",
+          "tool": "read_sensor",
+          "args": [
+            13
+          ]
+        },
+        {
+          "id": "c4",
+          "tool": "calibrate",
+          "args": [
+            "$r4",
+            4
+          ]
+        },
+        {
+          "id": "r5",
+          "tool": "read_sensor",
+          "args": [
+            16
+          ]
+        },
+        {
+          "id": "c5",
+          "tool": "calibrate",
+          "args": [
+            "$r5",
+            -4
+          ]
+        },
+        {
+          "id": "r6",
+          "tool": "read_sensor",
+          "args": [
+            19
+          ]
+        },
+        {
+          "id": "c6",
+          "tool": "calibrate",
+          "args": [
+            "$r6",
+            3
+          ]
+        },
+        {
+          "id": "agg",
+          "tool": "aggregate",
+          "args": [
+            [
+              "$c0",
+              "$c1",
+              "$c2",
+              "$c3",
+              "$c4",
+              "$c5",
+              "$c6"
+            ]
+          ]
+        },
+        {
+          "id": "out",
+          "tool": "scale",
+          "args": [
+            "$agg",
+            2
+          ]
+        }
+      ],
+      "oracle_return": "$out"
+    },
+    {
+      "task_id": "fanin_w7_02",
+      "kind": "fanin",
+      "depth": null,
+      "width": 7,
+      "instruction": "For these sensor_id:offset pairs [53:-1, 56:-5, 59:3, 62:-3, 1:-2, 4:-3, 7:-4], read each sensor, calibrate each reading with its offset, aggregate all calibrated values by summing them, then scale the aggregate by factor 3. Report the exact integer final value.",
+      "answer": 3822,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "r0",
+          "tool": "read_sensor",
+          "args": [
+            53
+          ]
+        },
+        {
+          "id": "c0",
+          "tool": "calibrate",
+          "args": [
+            "$r0",
+            -1
+          ]
+        },
+        {
+          "id": "r1",
+          "tool": "read_sensor",
+          "args": [
+            56
+          ]
+        },
+        {
+          "id": "c1",
+          "tool": "calibrate",
+          "args": [
+            "$r1",
+            -5
+          ]
+        },
+        {
+          "id": "r2",
+          "tool": "read_sensor",
+          "args": [
+            59
+          ]
+        },
+        {
+          "id": "c2",
+          "tool": "calibrate",
+          "args": [
+            "$r2",
+            3
+          ]
+        },
+        {
+          "id": "r3",
+          "tool": "read_sensor",
+          "args": [
+            62
+          ]
+        },
+        {
+          "id": "c3",
+          "tool": "calibrate",
+          "args": [
+            "$r3",
+            -3
+          ]
+        },
+        {
+          "id": "r4",
+          "tool": "read_sensor",
+          "args": [
+            1
+          ]
+        },
+        {
+          "id": "c4",
+          "tool": "calibrate",
+          "args": [
+            "$r4",
+            -2
+          ]
+        },
+        {
+          "id": "r5",
+          "tool": "read_sensor",
+          "args": [
+            4
+          ]
+        },
+        {
+          "id": "c5",
+          "tool": "calibrate",
+          "args": [
+            "$r5",
+            -3
+          ]
+        },
+        {
+          "id": "r6",
+          "tool": "read_sensor",
+          "args": [
+            7
+          ]
+        },
+        {
+          "id": "c6",
+          "tool": "calibrate",
+          "args": [
+            "$r6",
+            -4
+          ]
+        },
+        {
+          "id": "agg",
+          "tool": "aggregate",
+          "args": [
+            [
+              "$c0",
+              "$c1",
+              "$c2",
+              "$c3",
+              "$c4",
+              "$c5",
+              "$c6"
+            ]
+          ]
+        },
+        {
+          "id": "out",
+          "tool": "scale",
+          "args": [
+            "$agg",
+            3
+          ]
+        }
+      ],
+      "oracle_return": "$out"
+    },
+    {
+      "task_id": "fanin_w7_03",
+      "kind": "fanin",
+      "depth": null,
+      "width": 7,
+      "instruction": "For these sensor_id:offset pairs [1:-1, 4:2, 7:-3, 10:2, 13:5, 16:-3, 19:-2], read each sensor, calibrate each reading with its offset, aggregate all calibrated values by summing them, then scale the aggregate by factor 4. Report the exact integer final value.",
+      "answer": 5308,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "r0",
+          "tool": "read_sensor",
+          "args": [
+            1
+          ]
+        },
+        {
+          "id": "c0",
+          "tool": "calibrate",
+          "args": [
+            "$r0",
+            -1
+          ]
+        },
+        {
+          "id": "r1",
+          "tool": "read_sensor",
+          "args": [
+            4
+          ]
+        },
+        {
+          "id": "c1",
+          "tool": "calibrate",
+          "args": [
+            "$r1",
+            2
+          ]
+        },
+        {
+          "id": "r2",
+          "tool": "read_sensor",
+          "args": [
+            7
+          ]
+        },
+        {
+          "id": "c2",
+          "tool": "calibrate",
+          "args": [
+            "$r2",
+            -3
+          ]
+        },
+        {
+          "id": "r3",
+          "tool": "read_sensor",
+          "args": [
+            10
+          ]
+        },
+        {
+          "id": "c3",
+          "tool": "calibrate",
+          "args": [
+            "$r3",
+            2
+          ]
+        },
+        {
+          "id": "r4",
+          "tool": "read_sensor",
+          "args": [
+            13
+          ]
+        },
+        {
+          "id": "c4",
+          "tool": "calibrate",
+          "args": [
+            "$r4",
+            5
+          ]
+        },
+        {
+          "id": "r5",
+          "tool": "read_sensor",
+          "args": [
+            16
+          ]
+        },
+        {
+          "id": "c5",
+          "tool": "calibrate",
+          "args": [
+            "$r5",
+            -3
+          ]
+        },
+        {
+          "id": "r6",
+          "tool": "read_sensor",
+          "args": [
+            19
+          ]
+        },
+        {
+          "id": "c6",
+          "tool": "calibrate",
+          "args": [
+            "$r6",
+            -2
+          ]
+        },
+        {
+          "id": "agg",
+          "tool": "aggregate",
+          "args": [
+            [
+              "$c0",
+              "$c1",
+              "$c2",
+              "$c3",
+              "$c4",
+              "$c5",
+              "$c6"
+            ]
+          ]
+        },
+        {
+          "id": "out",
+          "tool": "scale",
+          "args": [
+            "$agg",
+            4
+          ]
+        }
+      ],
+      "oracle_return": "$out"
+    },
+    {
+      "task_id": "fanin_w7_04",
+      "kind": "fanin",
+      "depth": null,
+      "width": 7,
+      "instruction": "For these sensor_id:offset pairs [6:-4, 9:1, 12:0, 15:5, 18:-5, 21:1, 24:5], read each sensor, calibrate each reading with its offset, aggregate all calibrated values by summing them, then scale the aggregate by factor 4. Report the exact integer final value.",
+      "answer": 3736,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "r0",
+          "tool": "read_sensor",
+          "args": [
+            6
+          ]
+        },
+        {
+          "id": "c0",
+          "tool": "calibrate",
+          "args": [
+            "$r0",
+            -4
+          ]
+        },
+        {
+          "id": "r1",
+          "tool": "read_sensor",
+          "args": [
+            9
+          ]
+        },
+        {
+          "id": "c1",
+          "tool": "calibrate",
+          "args": [
+            "$r1",
+            1
+          ]
+        },
+        {
+          "id": "r2",
+          "tool": "read_sensor",
+          "args": [
+            12
+          ]
+        },
+        {
+          "id": "c2",
+          "tool": "calibrate",
+          "args": [
+            "$r2",
+            0
+          ]
+        },
+        {
+          "id": "r3",
+          "tool": "read_sensor",
+          "args": [
+            15
+          ]
+        },
+        {
+          "id": "c3",
+          "tool": "calibrate",
+          "args": [
+            "$r3",
+            5
+          ]
+        },
+        {
+          "id": "r4",
+          "tool": "read_sensor",
+          "args": [
+            18
+          ]
+        },
+        {
+          "id": "c4",
+          "tool": "calibrate",
+          "args": [
+            "$r4",
+            -5
+          ]
+        },
+        {
+          "id": "r5",
+          "tool": "read_sensor",
+          "args": [
+            21
+          ]
+        },
+        {
+          "id": "c5",
+          "tool": "calibrate",
+          "args": [
+            "$r5",
+            1
+          ]
+        },
+        {
+          "id": "r6",
+          "tool": "read_sensor",
+          "args": [
+            24
+          ]
+        },
+        {
+          "id": "c6",
+          "tool": "calibrate",
+          "args": [
+            "$r6",
+            5
+          ]
+        },
+        {
+          "id": "agg",
+          "tool": "aggregate",
+          "args": [
+            [
+              "$c0",
+              "$c1",
+              "$c2",
+              "$c3",
+              "$c4",
+              "$c5",
+              "$c6"
+            ]
+          ]
+        },
+        {
+          "id": "out",
+          "tool": "scale",
+          "args": [
+            "$agg",
+            4
+          ]
+        }
+      ],
+      "oracle_return": "$out"
+    },
+    {
+      "task_id": "fanin_w7_05",
+      "kind": "fanin",
+      "depth": null,
+      "width": 7,
+      "instruction": "For these sensor_id:offset pairs [56:-3, 59:0, 62:-5, 1:-1, 4:3, 7:-5, 10:2], read each sensor, calibrate each reading with its offset, aggregate all calibrated values by summing them, then scale the aggregate by factor 5. Report the exact integer final value.",
+      "answer": 6120,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "r0",
+          "tool": "read_sensor",
+          "args": [
+            56
+          ]
+        },
+        {
+          "id": "c0",
+          "tool": "calibrate",
+          "args": [
+            "$r0",
+            -3
+          ]
+        },
+        {
+          "id": "r1",
+          "tool": "read_sensor",
+          "args": [
+            59
+          ]
+        },
+        {
+          "id": "c1",
+          "tool": "calibrate",
+          "args": [
+            "$r1",
+            0
+          ]
+        },
+        {
+          "id": "r2",
+          "tool": "read_sensor",
+          "args": [
+            62
+          ]
+        },
+        {
+          "id": "c2",
+          "tool": "calibrate",
+          "args": [
+            "$r2",
+            -5
+          ]
+        },
+        {
+          "id": "r3",
+          "tool": "read_sensor",
+          "args": [
+            1
+          ]
+        },
+        {
+          "id": "c3",
+          "tool": "calibrate",
+          "args": [
+            "$r3",
+            -1
+          ]
+        },
+        {
+          "id": "r4",
+          "tool": "read_sensor",
+          "args": [
+            4
+          ]
+        },
+        {
+          "id": "c4",
+          "tool": "calibrate",
+          "args": [
+            "$r4",
+            3
+          ]
+        },
+        {
+          "id": "r5",
+          "tool": "read_sensor",
+          "args": [
+            7
+          ]
+        },
+        {
+          "id": "c5",
+          "tool": "calibrate",
+          "args": [
+            "$r5",
+            -5
+          ]
+        },
+        {
+          "id": "r6",
+          "tool": "read_sensor",
+          "args": [
+            10
+          ]
+        },
+        {
+          "id": "c6",
+          "tool": "calibrate",
+          "args": [
+            "$r6",
+            2
+          ]
+        },
+        {
+          "id": "agg",
+          "tool": "aggregate",
+          "args": [
+            [
+              "$c0",
+              "$c1",
+              "$c2",
+              "$c3",
+              "$c4",
+              "$c5",
+              "$c6"
+            ]
+          ]
+        },
+        {
+          "id": "out",
+          "tool": "scale",
+          "args": [
+            "$agg",
+            5
+          ]
+        }
+      ],
+      "oracle_return": "$out"
+    },
+    {
+      "task_id": "fanin_w7_06",
+      "kind": "fanin",
+      "depth": null,
+      "width": 7,
+      "instruction": "For these sensor_id:offset pairs [60:3, 63:2, 2:-2, 5:3, 8:1, 11:4, 14:-1], read each sensor, calibrate each reading with its offset, aggregate all calibrated values by summing them, then scale the aggregate by factor 4. Report the exact integer final value.",
+      "answer": 4184,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "r0",
+          "tool": "read_sensor",
+          "args": [
+            60
+          ]
+        },
+        {
+          "id": "c0",
+          "tool": "calibrate",
+          "args": [
+            "$r0",
+            3
+          ]
+        },
+        {
+          "id": "r1",
+          "tool": "read_sensor",
+          "args": [
+            63
+          ]
+        },
+        {
+          "id": "c1",
+          "tool": "calibrate",
+          "args": [
+            "$r1",
+            2
+          ]
+        },
+        {
+          "id": "r2",
+          "tool": "read_sensor",
+          "args": [
+            2
+          ]
+        },
+        {
+          "id": "c2",
+          "tool": "calibrate",
+          "args": [
+            "$r2",
+            -2
+          ]
+        },
+        {
+          "id": "r3",
+          "tool": "read_sensor",
+          "args": [
+            5
+          ]
+        },
+        {
+          "id": "c3",
+          "tool": "calibrate",
+          "args": [
+            "$r3",
+            3
+          ]
+        },
+        {
+          "id": "r4",
+          "tool": "read_sensor",
+          "args": [
+            8
+          ]
+        },
+        {
+          "id": "c4",
+          "tool": "calibrate",
+          "args": [
+            "$r4",
+            1
+          ]
+        },
+        {
+          "id": "r5",
+          "tool": "read_sensor",
+          "args": [
+            11
+          ]
+        },
+        {
+          "id": "c5",
+          "tool": "calibrate",
+          "args": [
+            "$r5",
+            4
+          ]
+        },
+        {
+          "id": "r6",
+          "tool": "read_sensor",
+          "args": [
+            14
+          ]
+        },
+        {
+          "id": "c6",
+          "tool": "calibrate",
+          "args": [
+            "$r6",
+            -1
+          ]
+        },
+        {
+          "id": "agg",
+          "tool": "aggregate",
+          "args": [
+            [
+              "$c0",
+              "$c1",
+              "$c2",
+              "$c3",
+              "$c4",
+              "$c5",
+              "$c6"
+            ]
+          ]
+        },
+        {
+          "id": "out",
+          "tool": "scale",
+          "args": [
+            "$agg",
+            4
+          ]
+        }
+      ],
+      "oracle_return": "$out"
+    },
+    {
+      "task_id": "fanin_w7_07",
+      "kind": "fanin",
+      "depth": null,
+      "width": 7,
+      "instruction": "For these sensor_id:offset pairs [3:-4, 6:-5, 9:-4, 12:1, 15:-3, 18:-3, 21:-4], read each sensor, calibrate each reading with its offset, aggregate all calibrated values by summing them, then scale the aggregate by factor 4. Report the exact integer final value.",
+      "answer": 3412,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "r0",
+          "tool": "read_sensor",
+          "args": [
+            3
+          ]
+        },
+        {
+          "id": "c0",
+          "tool": "calibrate",
+          "args": [
+            "$r0",
+            -4
+          ]
+        },
+        {
+          "id": "r1",
+          "tool": "read_sensor",
+          "args": [
+            6
+          ]
+        },
+        {
+          "id": "c1",
+          "tool": "calibrate",
+          "args": [
+            "$r1",
+            -5
+          ]
+        },
+        {
+          "id": "r2",
+          "tool": "read_sensor",
+          "args": [
+            9
+          ]
+        },
+        {
+          "id": "c2",
+          "tool": "calibrate",
+          "args": [
+            "$r2",
+            -4
+          ]
+        },
+        {
+          "id": "r3",
+          "tool": "read_sensor",
+          "args": [
+            12
+          ]
+        },
+        {
+          "id": "c3",
+          "tool": "calibrate",
+          "args": [
+            "$r3",
+            1
+          ]
+        },
+        {
+          "id": "r4",
+          "tool": "read_sensor",
+          "args": [
+            15
+          ]
+        },
+        {
+          "id": "c4",
+          "tool": "calibrate",
+          "args": [
+            "$r4",
+            -3
+          ]
+        },
+        {
+          "id": "r5",
+          "tool": "read_sensor",
+          "args": [
+            18
+          ]
+        },
+        {
+          "id": "c5",
+          "tool": "calibrate",
+          "args": [
+            "$r5",
+            -3
+          ]
+        },
+        {
+          "id": "r6",
+          "tool": "read_sensor",
+          "args": [
+            21
+          ]
+        },
+        {
+          "id": "c6",
+          "tool": "calibrate",
+          "args": [
+            "$r6",
+            -4
+          ]
+        },
+        {
+          "id": "agg",
+          "tool": "aggregate",
+          "args": [
+            [
+              "$c0",
+              "$c1",
+              "$c2",
+              "$c3",
+              "$c4",
+              "$c5",
+              "$c6"
+            ]
+          ]
+        },
+        {
+          "id": "out",
+          "tool": "scale",
+          "args": [
+            "$agg",
+            4
+          ]
+        }
+      ],
+      "oracle_return": "$out"
+    },
+    {
+      "task_id": "fanin_w7_08",
+      "kind": "fanin",
+      "depth": null,
+      "width": 7,
+      "instruction": "For these sensor_id:offset pairs [6:-1, 9:4, 12:3, 15:2, 18:-3, 21:5, 24:2], read each sensor, calibrate each reading with its offset, aggregate all calibrated values by summing them, then scale the aggregate by factor 4. Report the exact integer final value.",
+      "answer": 3772,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "r0",
+          "tool": "read_sensor",
+          "args": [
+            6
+          ]
+        },
+        {
+          "id": "c0",
+          "tool": "calibrate",
+          "args": [
+            "$r0",
+            -1
+          ]
+        },
+        {
+          "id": "r1",
+          "tool": "read_sensor",
+          "args": [
+            9
+          ]
+        },
+        {
+          "id": "c1",
+          "tool": "calibrate",
+          "args": [
+            "$r1",
+            4
+          ]
+        },
+        {
+          "id": "r2",
+          "tool": "read_sensor",
+          "args": [
+            12
+          ]
+        },
+        {
+          "id": "c2",
+          "tool": "calibrate",
+          "args": [
+            "$r2",
+            3
+          ]
+        },
+        {
+          "id": "r3",
+          "tool": "read_sensor",
+          "args": [
+            15
+          ]
+        },
+        {
+          "id": "c3",
+          "tool": "calibrate",
+          "args": [
+            "$r3",
+            2
+          ]
+        },
+        {
+          "id": "r4",
+          "tool": "read_sensor",
+          "args": [
+            18
+          ]
+        },
+        {
+          "id": "c4",
+          "tool": "calibrate",
+          "args": [
+            "$r4",
+            -3
+          ]
+        },
+        {
+          "id": "r5",
+          "tool": "read_sensor",
+          "args": [
+            21
+          ]
+        },
+        {
+          "id": "c5",
+          "tool": "calibrate",
+          "args": [
+            "$r5",
+            5
+          ]
+        },
+        {
+          "id": "r6",
+          "tool": "read_sensor",
+          "args": [
+            24
+          ]
+        },
+        {
+          "id": "c6",
+          "tool": "calibrate",
+          "args": [
+            "$r6",
+            2
+          ]
+        },
+        {
+          "id": "agg",
+          "tool": "aggregate",
+          "args": [
+            [
+              "$c0",
+              "$c1",
+              "$c2",
+              "$c3",
+              "$c4",
+              "$c5",
+              "$c6"
+            ]
+          ]
+        },
+        {
+          "id": "out",
+          "tool": "scale",
+          "args": [
+            "$agg",
+            4
+          ]
+        }
+      ],
+      "oracle_return": "$out"
+    },
+    {
+      "task_id": "fanin_w7_09",
+      "kind": "fanin",
+      "depth": null,
+      "width": 7,
+      "instruction": "For these sensor_id:offset pairs [58:3, 61:-1, 0:5, 3:-3, 6:5, 9:0, 12:2], read each sensor, calibrate each reading with its offset, aggregate all calibrated values by summing them, then scale the aggregate by factor 4. Report the exact integer final value.",
+      "answer": 4640,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "r0",
+          "tool": "read_sensor",
+          "args": [
+            58
+          ]
+        },
+        {
+          "id": "c0",
+          "tool": "calibrate",
+          "args": [
+            "$r0",
+            3
+          ]
+        },
+        {
+          "id": "r1",
+          "tool": "read_sensor",
+          "args": [
+            61
+          ]
+        },
+        {
+          "id": "c1",
+          "tool": "calibrate",
+          "args": [
+            "$r1",
+            -1
+          ]
+        },
+        {
+          "id": "r2",
+          "tool": "read_sensor",
+          "args": [
+            0
+          ]
+        },
+        {
+          "id": "c2",
+          "tool": "calibrate",
+          "args": [
+            "$r2",
+            5
+          ]
+        },
+        {
+          "id": "r3",
+          "tool": "read_sensor",
+          "args": [
+            3
+          ]
+        },
+        {
+          "id": "c3",
+          "tool": "calibrate",
+          "args": [
+            "$r3",
+            -3
+          ]
+        },
+        {
+          "id": "r4",
+          "tool": "read_sensor",
+          "args": [
+            6
+          ]
+        },
+        {
+          "id": "c4",
+          "tool": "calibrate",
+          "args": [
+            "$r4",
+            5
+          ]
+        },
+        {
+          "id": "r5",
+          "tool": "read_sensor",
+          "args": [
+            9
+          ]
+        },
+        {
+          "id": "c5",
+          "tool": "calibrate",
+          "args": [
+            "$r5",
+            0
+          ]
+        },
+        {
+          "id": "r6",
+          "tool": "read_sensor",
+          "args": [
+            12
+          ]
+        },
+        {
+          "id": "c6",
+          "tool": "calibrate",
+          "args": [
+            "$r6",
+            2
+          ]
+        },
+        {
+          "id": "agg",
+          "tool": "aggregate",
+          "args": [
+            [
+              "$c0",
+              "$c1",
+              "$c2",
+              "$c3",
+              "$c4",
+              "$c5",
+              "$c6"
+            ]
+          ]
+        },
+        {
+          "id": "out",
+          "tool": "scale",
+          "args": [
+            "$agg",
+            4
+          ]
+        }
+      ],
+      "oracle_return": "$out"
+    },
+    {
+      "task_id": "fanin_w7_10",
+      "kind": "fanin",
+      "depth": null,
+      "width": 7,
+      "instruction": "For these sensor_id:offset pairs [61:0, 0:-2, 3:5, 6:-5, 9:5, 12:3, 15:-1], read each sensor, calibrate each reading with its offset, aggregate all calibrated values by summing them, then scale the aggregate by factor 3. Report the exact integer final value.",
+      "answer": 2805,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "r0",
+          "tool": "read_sensor",
+          "args": [
+            61
+          ]
+        },
+        {
+          "id": "c0",
+          "tool": "calibrate",
+          "args": [
+            "$r0",
+            0
+          ]
+        },
+        {
+          "id": "r1",
+          "tool": "read_sensor",
+          "args": [
+            0
+          ]
+        },
+        {
+          "id": "c1",
+          "tool": "calibrate",
+          "args": [
+            "$r1",
+            -2
+          ]
+        },
+        {
+          "id": "r2",
+          "tool": "read_sensor",
+          "args": [
+            3
+          ]
+        },
+        {
+          "id": "c2",
+          "tool": "calibrate",
+          "args": [
+            "$r2",
+            5
+          ]
+        },
+        {
+          "id": "r3",
+          "tool": "read_sensor",
+          "args": [
+            6
+          ]
+        },
+        {
+          "id": "c3",
+          "tool": "calibrate",
+          "args": [
+            "$r3",
+            -5
+          ]
+        },
+        {
+          "id": "r4",
+          "tool": "read_sensor",
+          "args": [
+            9
+          ]
+        },
+        {
+          "id": "c4",
+          "tool": "calibrate",
+          "args": [
+            "$r4",
+            5
+          ]
+        },
+        {
+          "id": "r5",
+          "tool": "read_sensor",
+          "args": [
+            12
+          ]
+        },
+        {
+          "id": "c5",
+          "tool": "calibrate",
+          "args": [
+            "$r5",
+            3
+          ]
+        },
+        {
+          "id": "r6",
+          "tool": "read_sensor",
+          "args": [
+            15
+          ]
+        },
+        {
+          "id": "c6",
+          "tool": "calibrate",
+          "args": [
+            "$r6",
+            -1
+          ]
+        },
+        {
+          "id": "agg",
+          "tool": "aggregate",
+          "args": [
+            [
+              "$c0",
+              "$c1",
+              "$c2",
+              "$c3",
+              "$c4",
+              "$c5",
+              "$c6"
+            ]
+          ]
+        },
+        {
+          "id": "out",
+          "tool": "scale",
+          "args": [
+            "$agg",
+            3
+          ]
+        }
+      ],
+      "oracle_return": "$out"
+    },
+    {
+      "task_id": "fanin_w7_11",
+      "kind": "fanin",
+      "depth": null,
+      "width": 7,
+      "instruction": "For these sensor_id:offset pairs [6:2, 9:-2, 12:-5, 15:-2, 18:-1, 21:-5, 24:0], read each sensor, calibrate each reading with its offset, aggregate all calibrated values by summing them, then scale the aggregate by factor 4. Report the exact integer final value.",
+      "answer": 3672,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "r0",
+          "tool": "read_sensor",
+          "args": [
+            6
+          ]
+        },
+        {
+          "id": "c0",
+          "tool": "calibrate",
+          "args": [
+            "$r0",
+            2
+          ]
+        },
+        {
+          "id": "r1",
+          "tool": "read_sensor",
+          "args": [
+            9
+          ]
+        },
+        {
+          "id": "c1",
+          "tool": "calibrate",
+          "args": [
+            "$r1",
+            -2
+          ]
+        },
+        {
+          "id": "r2",
+          "tool": "read_sensor",
+          "args": [
+            12
+          ]
+        },
+        {
+          "id": "c2",
+          "tool": "calibrate",
+          "args": [
+            "$r2",
+            -5
+          ]
+        },
+        {
+          "id": "r3",
+          "tool": "read_sensor",
+          "args": [
+            15
+          ]
+        },
+        {
+          "id": "c3",
+          "tool": "calibrate",
+          "args": [
+            "$r3",
+            -2
+          ]
+        },
+        {
+          "id": "r4",
+          "tool": "read_sensor",
+          "args": [
+            18
+          ]
+        },
+        {
+          "id": "c4",
+          "tool": "calibrate",
+          "args": [
+            "$r4",
+            -1
+          ]
+        },
+        {
+          "id": "r5",
+          "tool": "read_sensor",
+          "args": [
+            21
+          ]
+        },
+        {
+          "id": "c5",
+          "tool": "calibrate",
+          "args": [
+            "$r5",
+            -5
+          ]
+        },
+        {
+          "id": "r6",
+          "tool": "read_sensor",
+          "args": [
+            24
+          ]
+        },
+        {
+          "id": "c6",
+          "tool": "calibrate",
+          "args": [
+            "$r6",
+            0
+          ]
+        },
+        {
+          "id": "agg",
+          "tool": "aggregate",
+          "args": [
+            [
+              "$c0",
+              "$c1",
+              "$c2",
+              "$c3",
+              "$c4",
+              "$c5",
+              "$c6"
+            ]
+          ]
+        },
+        {
+          "id": "out",
+          "tool": "scale",
+          "args": [
+            "$agg",
+            4
+          ]
+        }
+      ],
+      "oracle_return": "$out"
+    },
+    {
+      "task_id": "fanin_w9_00",
+      "kind": "fanin",
+      "depth": null,
+      "width": 9,
+      "instruction": "For these sensor_id:offset pairs [8:5, 11:-4, 14:2, 17:4, 20:0, 23:4, 26:-4, 29:-3, 32:0], read each sensor, calibrate each reading with its offset, aggregate all calibrated values by summing them, then scale the aggregate by factor 4. Report the exact integer final value.",
+      "answer": 7828,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "r0",
+          "tool": "read_sensor",
+          "args": [
+            8
+          ]
+        },
+        {
+          "id": "c0",
+          "tool": "calibrate",
+          "args": [
+            "$r0",
+            5
+          ]
+        },
+        {
+          "id": "r1",
+          "tool": "read_sensor",
+          "args": [
+            11
+          ]
+        },
+        {
+          "id": "c1",
+          "tool": "calibrate",
+          "args": [
+            "$r1",
+            -4
+          ]
+        },
+        {
+          "id": "r2",
+          "tool": "read_sensor",
+          "args": [
+            14
+          ]
+        },
+        {
+          "id": "c2",
+          "tool": "calibrate",
+          "args": [
+            "$r2",
+            2
+          ]
+        },
+        {
+          "id": "r3",
+          "tool": "read_sensor",
+          "args": [
+            17
+          ]
+        },
+        {
+          "id": "c3",
+          "tool": "calibrate",
+          "args": [
+            "$r3",
+            4
+          ]
+        },
+        {
+          "id": "r4",
+          "tool": "read_sensor",
+          "args": [
+            20
+          ]
+        },
+        {
+          "id": "c4",
+          "tool": "calibrate",
+          "args": [
+            "$r4",
+            0
+          ]
+        },
+        {
+          "id": "r5",
+          "tool": "read_sensor",
+          "args": [
+            23
+          ]
+        },
+        {
+          "id": "c5",
+          "tool": "calibrate",
+          "args": [
+            "$r5",
+            4
+          ]
+        },
+        {
+          "id": "r6",
+          "tool": "read_sensor",
+          "args": [
+            26
+          ]
+        },
+        {
+          "id": "c6",
+          "tool": "calibrate",
+          "args": [
+            "$r6",
+            -4
+          ]
+        },
+        {
+          "id": "r7",
+          "tool": "read_sensor",
+          "args": [
+            29
+          ]
+        },
+        {
+          "id": "c7",
+          "tool": "calibrate",
+          "args": [
+            "$r7",
+            -3
+          ]
+        },
+        {
+          "id": "r8",
+          "tool": "read_sensor",
+          "args": [
+            32
+          ]
+        },
+        {
+          "id": "c8",
+          "tool": "calibrate",
+          "args": [
+            "$r8",
+            0
+          ]
+        },
+        {
+          "id": "agg",
+          "tool": "aggregate",
+          "args": [
+            [
+              "$c0",
+              "$c1",
+              "$c2",
+              "$c3",
+              "$c4",
+              "$c5",
+              "$c6",
+              "$c7",
+              "$c8"
+            ]
+          ]
+        },
+        {
+          "id": "out",
+          "tool": "scale",
+          "args": [
+            "$agg",
+            4
+          ]
+        }
+      ],
+      "oracle_return": "$out"
+    },
+    {
+      "task_id": "fanin_w9_01",
+      "kind": "fanin",
+      "depth": null,
+      "width": 9,
+      "instruction": "For these sensor_id:offset pairs [5:-1, 8:5, 11:2, 14:0, 17:4, 20:1, 23:4, 26:2, 29:4], read each sensor, calibrate each reading with its offset, aggregate all calibrated values by summing them, then scale the aggregate by factor 2. Report the exact integer final value.",
+      "answer": 3700,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "r0",
+          "tool": "read_sensor",
+          "args": [
+            5
+          ]
+        },
+        {
+          "id": "c0",
+          "tool": "calibrate",
+          "args": [
+            "$r0",
+            -1
+          ]
+        },
+        {
+          "id": "r1",
+          "tool": "read_sensor",
+          "args": [
+            8
+          ]
+        },
+        {
+          "id": "c1",
+          "tool": "calibrate",
+          "args": [
+            "$r1",
+            5
+          ]
+        },
+        {
+          "id": "r2",
+          "tool": "read_sensor",
+          "args": [
+            11
+          ]
+        },
+        {
+          "id": "c2",
+          "tool": "calibrate",
+          "args": [
+            "$r2",
+            2
+          ]
+        },
+        {
+          "id": "r3",
+          "tool": "read_sensor",
+          "args": [
+            14
+          ]
+        },
+        {
+          "id": "c3",
+          "tool": "calibrate",
+          "args": [
+            "$r3",
+            0
+          ]
+        },
+        {
+          "id": "r4",
+          "tool": "read_sensor",
+          "args": [
+            17
+          ]
+        },
+        {
+          "id": "c4",
+          "tool": "calibrate",
+          "args": [
+            "$r4",
+            4
+          ]
+        },
+        {
+          "id": "r5",
+          "tool": "read_sensor",
+          "args": [
+            20
+          ]
+        },
+        {
+          "id": "c5",
+          "tool": "calibrate",
+          "args": [
+            "$r5",
+            1
+          ]
+        },
+        {
+          "id": "r6",
+          "tool": "read_sensor",
+          "args": [
+            23
+          ]
+        },
+        {
+          "id": "c6",
+          "tool": "calibrate",
+          "args": [
+            "$r6",
+            4
+          ]
+        },
+        {
+          "id": "r7",
+          "tool": "read_sensor",
+          "args": [
+            26
+          ]
+        },
+        {
+          "id": "c7",
+          "tool": "calibrate",
+          "args": [
+            "$r7",
+            2
+          ]
+        },
+        {
+          "id": "r8",
+          "tool": "read_sensor",
+          "args": [
+            29
+          ]
+        },
+        {
+          "id": "c8",
+          "tool": "calibrate",
+          "args": [
+            "$r8",
+            4
+          ]
+        },
+        {
+          "id": "agg",
+          "tool": "aggregate",
+          "args": [
+            [
+              "$c0",
+              "$c1",
+              "$c2",
+              "$c3",
+              "$c4",
+              "$c5",
+              "$c6",
+              "$c7",
+              "$c8"
+            ]
+          ]
+        },
+        {
+          "id": "out",
+          "tool": "scale",
+          "args": [
+            "$agg",
+            2
+          ]
+        }
+      ],
+      "oracle_return": "$out"
+    },
+    {
+      "task_id": "fanin_w9_02",
+      "kind": "fanin",
+      "depth": null,
+      "width": 9,
+      "instruction": "For these sensor_id:offset pairs [5:5, 8:3, 11:1, 14:1, 17:-5, 20:-4, 23:-2, 26:1, 29:5], read each sensor, calibrate each reading with its offset, aggregate all calibrated values by summing them, then scale the aggregate by factor 2. Report the exact integer final value.",
+      "answer": 3668,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "r0",
+          "tool": "read_sensor",
+          "args": [
+            5
+          ]
+        },
+        {
+          "id": "c0",
+          "tool": "calibrate",
+          "args": [
+            "$r0",
+            5
+          ]
+        },
+        {
+          "id": "r1",
+          "tool": "read_sensor",
+          "args": [
+            8
+          ]
+        },
+        {
+          "id": "c1",
+          "tool": "calibrate",
+          "args": [
+            "$r1",
+            3
+          ]
+        },
+        {
+          "id": "r2",
+          "tool": "read_sensor",
+          "args": [
+            11
+          ]
+        },
+        {
+          "id": "c2",
+          "tool": "calibrate",
+          "args": [
+            "$r2",
+            1
+          ]
+        },
+        {
+          "id": "r3",
+          "tool": "read_sensor",
+          "args": [
+            14
+          ]
+        },
+        {
+          "id": "c3",
+          "tool": "calibrate",
+          "args": [
+            "$r3",
+            1
+          ]
+        },
+        {
+          "id": "r4",
+          "tool": "read_sensor",
+          "args": [
+            17
+          ]
+        },
+        {
+          "id": "c4",
+          "tool": "calibrate",
+          "args": [
+            "$r4",
+            -5
+          ]
+        },
+        {
+          "id": "r5",
+          "tool": "read_sensor",
+          "args": [
+            20
+          ]
+        },
+        {
+          "id": "c5",
+          "tool": "calibrate",
+          "args": [
+            "$r5",
+            -4
+          ]
+        },
+        {
+          "id": "r6",
+          "tool": "read_sensor",
+          "args": [
+            23
+          ]
+        },
+        {
+          "id": "c6",
+          "tool": "calibrate",
+          "args": [
+            "$r6",
+            -2
+          ]
+        },
+        {
+          "id": "r7",
+          "tool": "read_sensor",
+          "args": [
+            26
+          ]
+        },
+        {
+          "id": "c7",
+          "tool": "calibrate",
+          "args": [
+            "$r7",
+            1
+          ]
+        },
+        {
+          "id": "r8",
+          "tool": "read_sensor",
+          "args": [
+            29
+          ]
+        },
+        {
+          "id": "c8",
+          "tool": "calibrate",
+          "args": [
+            "$r8",
+            5
+          ]
+        },
+        {
+          "id": "agg",
+          "tool": "aggregate",
+          "args": [
+            [
+              "$c0",
+              "$c1",
+              "$c2",
+              "$c3",
+              "$c4",
+              "$c5",
+              "$c6",
+              "$c7",
+              "$c8"
+            ]
+          ]
+        },
+        {
+          "id": "out",
+          "tool": "scale",
+          "args": [
+            "$agg",
+            2
+          ]
+        }
+      ],
+      "oracle_return": "$out"
+    },
+    {
+      "task_id": "fanin_w9_03",
+      "kind": "fanin",
+      "depth": null,
+      "width": 9,
+      "instruction": "For these sensor_id:offset pairs [4:-1, 7:-2, 10:2, 13:-1, 16:3, 19:-1, 22:3, 25:3, 28:5], read each sensor, calibrate each reading with its offset, aggregate all calibrated values by summing them, then scale the aggregate by factor 3. Report the exact integer final value.",
+      "answer": 5313,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "r0",
+          "tool": "read_sensor",
+          "args": [
+            4
+          ]
+        },
+        {
+          "id": "c0",
+          "tool": "calibrate",
+          "args": [
+            "$r0",
+            -1
+          ]
+        },
+        {
+          "id": "r1",
+          "tool": "read_sensor",
+          "args": [
+            7
+          ]
+        },
+        {
+          "id": "c1",
+          "tool": "calibrate",
+          "args": [
+            "$r1",
+            -2
+          ]
+        },
+        {
+          "id": "r2",
+          "tool": "read_sensor",
+          "args": [
+            10
+          ]
+        },
+        {
+          "id": "c2",
+          "tool": "calibrate",
+          "args": [
+            "$r2",
+            2
+          ]
+        },
+        {
+          "id": "r3",
+          "tool": "read_sensor",
+          "args": [
+            13
+          ]
+        },
+        {
+          "id": "c3",
+          "tool": "calibrate",
+          "args": [
+            "$r3",
+            -1
+          ]
+        },
+        {
+          "id": "r4",
+          "tool": "read_sensor",
+          "args": [
+            16
+          ]
+        },
+        {
+          "id": "c4",
+          "tool": "calibrate",
+          "args": [
+            "$r4",
+            3
+          ]
+        },
+        {
+          "id": "r5",
+          "tool": "read_sensor",
+          "args": [
+            19
+          ]
+        },
+        {
+          "id": "c5",
+          "tool": "calibrate",
+          "args": [
+            "$r5",
+            -1
+          ]
+        },
+        {
+          "id": "r6",
+          "tool": "read_sensor",
+          "args": [
+            22
+          ]
+        },
+        {
+          "id": "c6",
+          "tool": "calibrate",
+          "args": [
+            "$r6",
+            3
+          ]
+        },
+        {
+          "id": "r7",
+          "tool": "read_sensor",
+          "args": [
+            25
+          ]
+        },
+        {
+          "id": "c7",
+          "tool": "calibrate",
+          "args": [
+            "$r7",
+            3
+          ]
+        },
+        {
+          "id": "r8",
+          "tool": "read_sensor",
+          "args": [
+            28
+          ]
+        },
+        {
+          "id": "c8",
+          "tool": "calibrate",
+          "args": [
+            "$r8",
+            5
+          ]
+        },
+        {
+          "id": "agg",
+          "tool": "aggregate",
+          "args": [
+            [
+              "$c0",
+              "$c1",
+              "$c2",
+              "$c3",
+              "$c4",
+              "$c5",
+              "$c6",
+              "$c7",
+              "$c8"
+            ]
+          ]
+        },
+        {
+          "id": "out",
+          "tool": "scale",
+          "args": [
+            "$agg",
+            3
+          ]
+        }
+      ],
+      "oracle_return": "$out"
+    },
+    {
+      "task_id": "fanin_w9_04",
+      "kind": "fanin",
+      "depth": null,
+      "width": 9,
+      "instruction": "For these sensor_id:offset pairs [21:2, 24:-3, 27:-5, 30:3, 33:-4, 36:1, 39:-1, 42:1, 45:-1], read each sensor, calibrate each reading with its offset, aggregate all calibrated values by summing them, then scale the aggregate by factor 5. Report the exact integer final value.",
+      "answer": 9035,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "r0",
+          "tool": "read_sensor",
+          "args": [
+            21
+          ]
+        },
+        {
+          "id": "c0",
+          "tool": "calibrate",
+          "args": [
+            "$r0",
+            2
+          ]
+        },
+        {
+          "id": "r1",
+          "tool": "read_sensor",
+          "args": [
+            24
+          ]
+        },
+        {
+          "id": "c1",
+          "tool": "calibrate",
+          "args": [
+            "$r1",
+            -3
+          ]
+        },
+        {
+          "id": "r2",
+          "tool": "read_sensor",
+          "args": [
+            27
+          ]
+        },
+        {
+          "id": "c2",
+          "tool": "calibrate",
+          "args": [
+            "$r2",
+            -5
+          ]
+        },
+        {
+          "id": "r3",
+          "tool": "read_sensor",
+          "args": [
+            30
+          ]
+        },
+        {
+          "id": "c3",
+          "tool": "calibrate",
+          "args": [
+            "$r3",
+            3
+          ]
+        },
+        {
+          "id": "r4",
+          "tool": "read_sensor",
+          "args": [
+            33
+          ]
+        },
+        {
+          "id": "c4",
+          "tool": "calibrate",
+          "args": [
+            "$r4",
+            -4
+          ]
+        },
+        {
+          "id": "r5",
+          "tool": "read_sensor",
+          "args": [
+            36
+          ]
+        },
+        {
+          "id": "c5",
+          "tool": "calibrate",
+          "args": [
+            "$r5",
+            1
+          ]
+        },
+        {
+          "id": "r6",
+          "tool": "read_sensor",
+          "args": [
+            39
+          ]
+        },
+        {
+          "id": "c6",
+          "tool": "calibrate",
+          "args": [
+            "$r6",
+            -1
+          ]
+        },
+        {
+          "id": "r7",
+          "tool": "read_sensor",
+          "args": [
+            42
+          ]
+        },
+        {
+          "id": "c7",
+          "tool": "calibrate",
+          "args": [
+            "$r7",
+            1
+          ]
+        },
+        {
+          "id": "r8",
+          "tool": "read_sensor",
+          "args": [
+            45
+          ]
+        },
+        {
+          "id": "c8",
+          "tool": "calibrate",
+          "args": [
+            "$r8",
+            -1
+          ]
+        },
+        {
+          "id": "agg",
+          "tool": "aggregate",
+          "args": [
+            [
+              "$c0",
+              "$c1",
+              "$c2",
+              "$c3",
+              "$c4",
+              "$c5",
+              "$c6",
+              "$c7",
+              "$c8"
+            ]
+          ]
+        },
+        {
+          "id": "out",
+          "tool": "scale",
+          "args": [
+            "$agg",
+            5
+          ]
+        }
+      ],
+      "oracle_return": "$out"
+    },
+    {
+      "task_id": "fanin_w9_05",
+      "kind": "fanin",
+      "depth": null,
+      "width": 9,
+      "instruction": "For these sensor_id:offset pairs [32:3, 35:-2, 38:3, 41:4, 44:4, 47:-4, 50:4, 53:-1, 56:-4], read each sensor, calibrate each reading with its offset, aggregate all calibrated values by summing them, then scale the aggregate by factor 4. Report the exact integer final value.",
+      "answer": 7812,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "r0",
+          "tool": "read_sensor",
+          "args": [
+            32
+          ]
+        },
+        {
+          "id": "c0",
+          "tool": "calibrate",
+          "args": [
+            "$r0",
+            3
+          ]
+        },
+        {
+          "id": "r1",
+          "tool": "read_sensor",
+          "args": [
+            35
+          ]
+        },
+        {
+          "id": "c1",
+          "tool": "calibrate",
+          "args": [
+            "$r1",
+            -2
+          ]
+        },
+        {
+          "id": "r2",
+          "tool": "read_sensor",
+          "args": [
+            38
+          ]
+        },
+        {
+          "id": "c2",
+          "tool": "calibrate",
+          "args": [
+            "$r2",
+            3
+          ]
+        },
+        {
+          "id": "r3",
+          "tool": "read_sensor",
+          "args": [
+            41
+          ]
+        },
+        {
+          "id": "c3",
+          "tool": "calibrate",
+          "args": [
+            "$r3",
+            4
+          ]
+        },
+        {
+          "id": "r4",
+          "tool": "read_sensor",
+          "args": [
+            44
+          ]
+        },
+        {
+          "id": "c4",
+          "tool": "calibrate",
+          "args": [
+            "$r4",
+            4
+          ]
+        },
+        {
+          "id": "r5",
+          "tool": "read_sensor",
+          "args": [
+            47
+          ]
+        },
+        {
+          "id": "c5",
+          "tool": "calibrate",
+          "args": [
+            "$r5",
+            -4
+          ]
+        },
+        {
+          "id": "r6",
+          "tool": "read_sensor",
+          "args": [
+            50
+          ]
+        },
+        {
+          "id": "c6",
+          "tool": "calibrate",
+          "args": [
+            "$r6",
+            4
+          ]
+        },
+        {
+          "id": "r7",
+          "tool": "read_sensor",
+          "args": [
+            53
+          ]
+        },
+        {
+          "id": "c7",
+          "tool": "calibrate",
+          "args": [
+            "$r7",
+            -1
+          ]
+        },
+        {
+          "id": "r8",
+          "tool": "read_sensor",
+          "args": [
+            56
+          ]
+        },
+        {
+          "id": "c8",
+          "tool": "calibrate",
+          "args": [
+            "$r8",
+            -4
+          ]
+        },
+        {
+          "id": "agg",
+          "tool": "aggregate",
+          "args": [
+            [
+              "$c0",
+              "$c1",
+              "$c2",
+              "$c3",
+              "$c4",
+              "$c5",
+              "$c6",
+              "$c7",
+              "$c8"
+            ]
+          ]
+        },
+        {
+          "id": "out",
+          "tool": "scale",
+          "args": [
+            "$agg",
+            4
+          ]
+        }
+      ],
+      "oracle_return": "$out"
+    },
+    {
+      "task_id": "fanin_w9_06",
+      "kind": "fanin",
+      "depth": null,
+      "width": 9,
+      "instruction": "For these sensor_id:offset pairs [2:-2, 5:-2, 8:-1, 11:5, 14:4, 17:1, 20:-1, 23:2, 26:-5], read each sensor, calibrate each reading with its offset, aggregate all calibrated values by summing them, then scale the aggregate by factor 5. Report the exact integer final value.",
+      "answer": 8025,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "r0",
+          "tool": "read_sensor",
+          "args": [
+            2
+          ]
+        },
+        {
+          "id": "c0",
+          "tool": "calibrate",
+          "args": [
+            "$r0",
+            -2
+          ]
+        },
+        {
+          "id": "r1",
+          "tool": "read_sensor",
+          "args": [
+            5
+          ]
+        },
+        {
+          "id": "c1",
+          "tool": "calibrate",
+          "args": [
+            "$r1",
+            -2
+          ]
+        },
+        {
+          "id": "r2",
+          "tool": "read_sensor",
+          "args": [
+            8
+          ]
+        },
+        {
+          "id": "c2",
+          "tool": "calibrate",
+          "args": [
+            "$r2",
+            -1
+          ]
+        },
+        {
+          "id": "r3",
+          "tool": "read_sensor",
+          "args": [
+            11
+          ]
+        },
+        {
+          "id": "c3",
+          "tool": "calibrate",
+          "args": [
+            "$r3",
+            5
+          ]
+        },
+        {
+          "id": "r4",
+          "tool": "read_sensor",
+          "args": [
+            14
+          ]
+        },
+        {
+          "id": "c4",
+          "tool": "calibrate",
+          "args": [
+            "$r4",
+            4
+          ]
+        },
+        {
+          "id": "r5",
+          "tool": "read_sensor",
+          "args": [
+            17
+          ]
+        },
+        {
+          "id": "c5",
+          "tool": "calibrate",
+          "args": [
+            "$r5",
+            1
+          ]
+        },
+        {
+          "id": "r6",
+          "tool": "read_sensor",
+          "args": [
+            20
+          ]
+        },
+        {
+          "id": "c6",
+          "tool": "calibrate",
+          "args": [
+            "$r6",
+            -1
+          ]
+        },
+        {
+          "id": "r7",
+          "tool": "read_sensor",
+          "args": [
+            23
+          ]
+        },
+        {
+          "id": "c7",
+          "tool": "calibrate",
+          "args": [
+            "$r7",
+            2
+          ]
+        },
+        {
+          "id": "r8",
+          "tool": "read_sensor",
+          "args": [
+            26
+          ]
+        },
+        {
+          "id": "c8",
+          "tool": "calibrate",
+          "args": [
+            "$r8",
+            -5
+          ]
+        },
+        {
+          "id": "agg",
+          "tool": "aggregate",
+          "args": [
+            [
+              "$c0",
+              "$c1",
+              "$c2",
+              "$c3",
+              "$c4",
+              "$c5",
+              "$c6",
+              "$c7",
+              "$c8"
+            ]
+          ]
+        },
+        {
+          "id": "out",
+          "tool": "scale",
+          "args": [
+            "$agg",
+            5
+          ]
+        }
+      ],
+      "oracle_return": "$out"
+    },
+    {
+      "task_id": "fanin_w9_07",
+      "kind": "fanin",
+      "depth": null,
+      "width": 9,
+      "instruction": "For these sensor_id:offset pairs [61:-5, 0:4, 3:3, 6:4, 9:4, 12:0, 15:1, 18:-1, 21:2], read each sensor, calibrate each reading with its offset, aggregate all calibrated values by summing them, then scale the aggregate by factor 3. Report the exact integer final value.",
+      "answer": 3963,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "r0",
+          "tool": "read_sensor",
+          "args": [
+            61
+          ]
+        },
+        {
+          "id": "c0",
+          "tool": "calibrate",
+          "args": [
+            "$r0",
+            -5
+          ]
+        },
+        {
+          "id": "r1",
+          "tool": "read_sensor",
+          "args": [
+            0
+          ]
+        },
+        {
+          "id": "c1",
+          "tool": "calibrate",
+          "args": [
+            "$r1",
+            4
+          ]
+        },
+        {
+          "id": "r2",
+          "tool": "read_sensor",
+          "args": [
+            3
+          ]
+        },
+        {
+          "id": "c2",
+          "tool": "calibrate",
+          "args": [
+            "$r2",
+            3
+          ]
+        },
+        {
+          "id": "r3",
+          "tool": "read_sensor",
+          "args": [
+            6
+          ]
+        },
+        {
+          "id": "c3",
+          "tool": "calibrate",
+          "args": [
+            "$r3",
+            4
+          ]
+        },
+        {
+          "id": "r4",
+          "tool": "read_sensor",
+          "args": [
+            9
+          ]
+        },
+        {
+          "id": "c4",
+          "tool": "calibrate",
+          "args": [
+            "$r4",
+            4
+          ]
+        },
+        {
+          "id": "r5",
+          "tool": "read_sensor",
+          "args": [
+            12
+          ]
+        },
+        {
+          "id": "c5",
+          "tool": "calibrate",
+          "args": [
+            "$r5",
+            0
+          ]
+        },
+        {
+          "id": "r6",
+          "tool": "read_sensor",
+          "args": [
+            15
+          ]
+        },
+        {
+          "id": "c6",
+          "tool": "calibrate",
+          "args": [
+            "$r6",
+            1
+          ]
+        },
+        {
+          "id": "r7",
+          "tool": "read_sensor",
+          "args": [
+            18
+          ]
+        },
+        {
+          "id": "c7",
+          "tool": "calibrate",
+          "args": [
+            "$r7",
+            -1
+          ]
+        },
+        {
+          "id": "r8",
+          "tool": "read_sensor",
+          "args": [
+            21
+          ]
+        },
+        {
+          "id": "c8",
+          "tool": "calibrate",
+          "args": [
+            "$r8",
+            2
+          ]
+        },
+        {
+          "id": "agg",
+          "tool": "aggregate",
+          "args": [
+            [
+              "$c0",
+              "$c1",
+              "$c2",
+              "$c3",
+              "$c4",
+              "$c5",
+              "$c6",
+              "$c7",
+              "$c8"
+            ]
+          ]
+        },
+        {
+          "id": "out",
+          "tool": "scale",
+          "args": [
+            "$agg",
+            3
+          ]
+        }
+      ],
+      "oracle_return": "$out"
+    },
+    {
+      "task_id": "fanin_w9_08",
+      "kind": "fanin",
+      "depth": null,
+      "width": 9,
+      "instruction": "For these sensor_id:offset pairs [43:2, 46:-4, 49:-2, 52:-1, 55:2, 58:4, 61:-2, 0:4, 3:-1], read each sensor, calibrate each reading with its offset, aggregate all calibrated values by summing them, then scale the aggregate by factor 3. Report the exact integer final value.",
+      "answer": 5919,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "r0",
+          "tool": "read_sensor",
+          "args": [
+            43
+          ]
+        },
+        {
+          "id": "c0",
+          "tool": "calibrate",
+          "args": [
+            "$r0",
+            2
+          ]
+        },
+        {
+          "id": "r1",
+          "tool": "read_sensor",
+          "args": [
+            46
+          ]
+        },
+        {
+          "id": "c1",
+          "tool": "calibrate",
+          "args": [
+            "$r1",
+            -4
+          ]
+        },
+        {
+          "id": "r2",
+          "tool": "read_sensor",
+          "args": [
+            49
+          ]
+        },
+        {
+          "id": "c2",
+          "tool": "calibrate",
+          "args": [
+            "$r2",
+            -2
+          ]
+        },
+        {
+          "id": "r3",
+          "tool": "read_sensor",
+          "args": [
+            52
+          ]
+        },
+        {
+          "id": "c3",
+          "tool": "calibrate",
+          "args": [
+            "$r3",
+            -1
+          ]
+        },
+        {
+          "id": "r4",
+          "tool": "read_sensor",
+          "args": [
+            55
+          ]
+        },
+        {
+          "id": "c4",
+          "tool": "calibrate",
+          "args": [
+            "$r4",
+            2
+          ]
+        },
+        {
+          "id": "r5",
+          "tool": "read_sensor",
+          "args": [
+            58
+          ]
+        },
+        {
+          "id": "c5",
+          "tool": "calibrate",
+          "args": [
+            "$r5",
+            4
+          ]
+        },
+        {
+          "id": "r6",
+          "tool": "read_sensor",
+          "args": [
+            61
+          ]
+        },
+        {
+          "id": "c6",
+          "tool": "calibrate",
+          "args": [
+            "$r6",
+            -2
+          ]
+        },
+        {
+          "id": "r7",
+          "tool": "read_sensor",
+          "args": [
+            0
+          ]
+        },
+        {
+          "id": "c7",
+          "tool": "calibrate",
+          "args": [
+            "$r7",
+            4
+          ]
+        },
+        {
+          "id": "r8",
+          "tool": "read_sensor",
+          "args": [
+            3
+          ]
+        },
+        {
+          "id": "c8",
+          "tool": "calibrate",
+          "args": [
+            "$r8",
+            -1
+          ]
+        },
+        {
+          "id": "agg",
+          "tool": "aggregate",
+          "args": [
+            [
+              "$c0",
+              "$c1",
+              "$c2",
+              "$c3",
+              "$c4",
+              "$c5",
+              "$c6",
+              "$c7",
+              "$c8"
+            ]
+          ]
+        },
+        {
+          "id": "out",
+          "tool": "scale",
+          "args": [
+            "$agg",
+            3
+          ]
+        }
+      ],
+      "oracle_return": "$out"
+    },
+    {
+      "task_id": "fanin_w9_09",
+      "kind": "fanin",
+      "depth": null,
+      "width": 9,
+      "instruction": "For these sensor_id:offset pairs [15:-2, 18:4, 21:-2, 24:-3, 27:2, 30:1, 33:-3, 36:0, 39:-1], read each sensor, calibrate each reading with its offset, aggregate all calibrated values by summing them, then scale the aggregate by factor 5. Report the exact integer final value.",
+      "answer": 7970,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "r0",
+          "tool": "read_sensor",
+          "args": [
+            15
+          ]
+        },
+        {
+          "id": "c0",
+          "tool": "calibrate",
+          "args": [
+            "$r0",
+            -2
+          ]
+        },
+        {
+          "id": "r1",
+          "tool": "read_sensor",
+          "args": [
+            18
+          ]
+        },
+        {
+          "id": "c1",
+          "tool": "calibrate",
+          "args": [
+            "$r1",
+            4
+          ]
+        },
+        {
+          "id": "r2",
+          "tool": "read_sensor",
+          "args": [
+            21
+          ]
+        },
+        {
+          "id": "c2",
+          "tool": "calibrate",
+          "args": [
+            "$r2",
+            -2
+          ]
+        },
+        {
+          "id": "r3",
+          "tool": "read_sensor",
+          "args": [
+            24
+          ]
+        },
+        {
+          "id": "c3",
+          "tool": "calibrate",
+          "args": [
+            "$r3",
+            -3
+          ]
+        },
+        {
+          "id": "r4",
+          "tool": "read_sensor",
+          "args": [
+            27
+          ]
+        },
+        {
+          "id": "c4",
+          "tool": "calibrate",
+          "args": [
+            "$r4",
+            2
+          ]
+        },
+        {
+          "id": "r5",
+          "tool": "read_sensor",
+          "args": [
+            30
+          ]
+        },
+        {
+          "id": "c5",
+          "tool": "calibrate",
+          "args": [
+            "$r5",
+            1
+          ]
+        },
+        {
+          "id": "r6",
+          "tool": "read_sensor",
+          "args": [
+            33
+          ]
+        },
+        {
+          "id": "c6",
+          "tool": "calibrate",
+          "args": [
+            "$r6",
+            -3
+          ]
+        },
+        {
+          "id": "r7",
+          "tool": "read_sensor",
+          "args": [
+            36
+          ]
+        },
+        {
+          "id": "c7",
+          "tool": "calibrate",
+          "args": [
+            "$r7",
+            0
+          ]
+        },
+        {
+          "id": "r8",
+          "tool": "read_sensor",
+          "args": [
+            39
+          ]
+        },
+        {
+          "id": "c8",
+          "tool": "calibrate",
+          "args": [
+            "$r8",
+            -1
+          ]
+        },
+        {
+          "id": "agg",
+          "tool": "aggregate",
+          "args": [
+            [
+              "$c0",
+              "$c1",
+              "$c2",
+              "$c3",
+              "$c4",
+              "$c5",
+              "$c6",
+              "$c7",
+              "$c8"
+            ]
+          ]
+        },
+        {
+          "id": "out",
+          "tool": "scale",
+          "args": [
+            "$agg",
+            5
+          ]
+        }
+      ],
+      "oracle_return": "$out"
+    },
+    {
+      "task_id": "fanin_w9_10",
+      "kind": "fanin",
+      "depth": null,
+      "width": 9,
+      "instruction": "For these sensor_id:offset pairs [14:-4, 17:3, 20:-3, 23:-5, 26:1, 29:3, 32:-4, 35:5, 38:-4], read each sensor, calibrate each reading with its offset, aggregate all calibrated values by summing them, then scale the aggregate by factor 2. Report the exact integer final value.",
+      "answer": 4006,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "r0",
+          "tool": "read_sensor",
+          "args": [
+            14
+          ]
+        },
+        {
+          "id": "c0",
+          "tool": "calibrate",
+          "args": [
+            "$r0",
+            -4
+          ]
+        },
+        {
+          "id": "r1",
+          "tool": "read_sensor",
+          "args": [
+            17
+          ]
+        },
+        {
+          "id": "c1",
+          "tool": "calibrate",
+          "args": [
+            "$r1",
+            3
+          ]
+        },
+        {
+          "id": "r2",
+          "tool": "read_sensor",
+          "args": [
+            20
+          ]
+        },
+        {
+          "id": "c2",
+          "tool": "calibrate",
+          "args": [
+            "$r2",
+            -3
+          ]
+        },
+        {
+          "id": "r3",
+          "tool": "read_sensor",
+          "args": [
+            23
+          ]
+        },
+        {
+          "id": "c3",
+          "tool": "calibrate",
+          "args": [
+            "$r3",
+            -5
+          ]
+        },
+        {
+          "id": "r4",
+          "tool": "read_sensor",
+          "args": [
+            26
+          ]
+        },
+        {
+          "id": "c4",
+          "tool": "calibrate",
+          "args": [
+            "$r4",
+            1
+          ]
+        },
+        {
+          "id": "r5",
+          "tool": "read_sensor",
+          "args": [
+            29
+          ]
+        },
+        {
+          "id": "c5",
+          "tool": "calibrate",
+          "args": [
+            "$r5",
+            3
+          ]
+        },
+        {
+          "id": "r6",
+          "tool": "read_sensor",
+          "args": [
+            32
+          ]
+        },
+        {
+          "id": "c6",
+          "tool": "calibrate",
+          "args": [
+            "$r6",
+            -4
+          ]
+        },
+        {
+          "id": "r7",
+          "tool": "read_sensor",
+          "args": [
+            35
+          ]
+        },
+        {
+          "id": "c7",
+          "tool": "calibrate",
+          "args": [
+            "$r7",
+            5
+          ]
+        },
+        {
+          "id": "r8",
+          "tool": "read_sensor",
+          "args": [
+            38
+          ]
+        },
+        {
+          "id": "c8",
+          "tool": "calibrate",
+          "args": [
+            "$r8",
+            -4
+          ]
+        },
+        {
+          "id": "agg",
+          "tool": "aggregate",
+          "args": [
+            [
+              "$c0",
+              "$c1",
+              "$c2",
+              "$c3",
+              "$c4",
+              "$c5",
+              "$c6",
+              "$c7",
+              "$c8"
+            ]
+          ]
+        },
+        {
+          "id": "out",
+          "tool": "scale",
+          "args": [
+            "$agg",
+            2
+          ]
+        }
+      ],
+      "oracle_return": "$out"
+    },
+    {
+      "task_id": "fanin_w9_11",
+      "kind": "fanin",
+      "depth": null,
+      "width": 9,
+      "instruction": "For these sensor_id:offset pairs [25:-2, 28:-2, 31:-3, 34:5, 37:0, 40:2, 43:-4, 46:-4, 49:-1], read each sensor, calibrate each reading with its offset, aggregate all calibrated values by summing them, then scale the aggregate by factor 2. Report the exact integer final value.",
+      "answer": 4542,
+      "answer_format": "exact integer",
+      "oracle_dag": [
+        {
+          "id": "r0",
+          "tool": "read_sensor",
+          "args": [
+            25
+          ]
+        },
+        {
+          "id": "c0",
+          "tool": "calibrate",
+          "args": [
+            "$r0",
+            -2
+          ]
+        },
+        {
+          "id": "r1",
+          "tool": "read_sensor",
+          "args": [
+            28
+          ]
+        },
+        {
+          "id": "c1",
+          "tool": "calibrate",
+          "args": [
+            "$r1",
+            -2
+          ]
+        },
+        {
+          "id": "r2",
+          "tool": "read_sensor",
+          "args": [
+            31
+          ]
+        },
+        {
+          "id": "c2",
+          "tool": "calibrate",
+          "args": [
+            "$r2",
+            -3
+          ]
+        },
+        {
+          "id": "r3",
+          "tool": "read_sensor",
+          "args": [
+            34
+          ]
+        },
+        {
+          "id": "c3",
+          "tool": "calibrate",
+          "args": [
+            "$r3",
+            5
+          ]
+        },
+        {
+          "id": "r4",
+          "tool": "read_sensor",
+          "args": [
+            37
+          ]
+        },
+        {
+          "id": "c4",
+          "tool": "calibrate",
+          "args": [
+            "$r4",
+            0
+          ]
+        },
+        {
+          "id": "r5",
+          "tool": "read_sensor",
+          "args": [
+            40
+          ]
+        },
+        {
+          "id": "c5",
+          "tool": "calibrate",
+          "args": [
+            "$r5",
+            2
+          ]
+        },
+        {
+          "id": "r6",
+          "tool": "read_sensor",
+          "args": [
+            43
+          ]
+        },
+        {
+          "id": "c6",
+          "tool": "calibrate",
+          "args": [
+            "$r6",
+            -4
+          ]
+        },
+        {
+          "id": "r7",
+          "tool": "read_sensor",
+          "args": [
+            46
+          ]
+        },
+        {
+          "id": "c7",
+          "tool": "calibrate",
+          "args": [
+            "$r7",
+            -4
+          ]
+        },
+        {
+          "id": "r8",
+          "tool": "read_sensor",
+          "args": [
+            49
+          ]
+        },
+        {
+          "id": "c8",
+          "tool": "calibrate",
+          "args": [
+            "$r8",
+            -1
+          ]
+        },
+        {
+          "id": "agg",
+          "tool": "aggregate",
+          "args": [
+            [
+              "$c0",
+              "$c1",
+              "$c2",
+              "$c3",
+              "$c4",
+              "$c5",
+              "$c6",
+              "$c7",
+              "$c8"
+            ]
+          ]
+        },
+        {
+          "id": "out",
+          "tool": "scale",
+          "args": [
+            "$agg",
+            2
+          ]
+        }
+      ],
+      "oracle_return": "$out"
+    }
+  ]
+}
